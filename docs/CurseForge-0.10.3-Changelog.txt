@@ -1,0 +1,13 @@
+Fifth Point 0.10.3 Beta
+• Removed all graphical aura/cooldown timer bars and segment artwork.
+• Added numeric countdowns with independent font, font size, anchor,
+  horizontal/vertical position, moving preview and a dedicated Timers tab.
+• Retuned Premeditation to cool blue-violet and color confirmed gained
+  combo points purple, up to the actual count received and not above 5.
+• Radial diamonds now point inward on all four placements.
+• Stealth (active) indicator enabled by default; updates outside combat
+  and in combat from readable state or the native aura fallback.
+• Updated editor with Blizzard-inspired frame, dark blue-black panels,
+  gilded details and spell artwork thumbnails.
+• Compatible with Forever 1.60.1 / Interface 16001; retains 71619
+  restricted-value guards. Automated simulation is not live game QA.

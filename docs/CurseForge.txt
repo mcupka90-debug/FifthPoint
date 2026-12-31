@@ -1,0 +1,32 @@
+Fifth Point — Rogue Combat HUD for World of Warcraft: Forever
+Version 1.0.0 • WoW Forever 1.60.1 / Interface 16001
+
+Keep your eyes on the fight.
+
+Fifth Point is a customizable combat HUD for Rogues. It brings the information that matters in a fight around your character: spell readiness, reactive abilities, proc auras, combo points, energy and weapon poison reminders. The original artwork uses a painterly fantasy style designed to remain readable against busy Warcraft environments.
+
+FEATURES
+• 37 original painted spell glyphs and seven signature aura designs. Six have independently painted narrow side and short top variants; Boot Knife uses a top-only aura. 46 configurable spell signals, including optional Stealth visibility before combat.
+• Ghostly Strike with combined Garrote or Ambush artwork, based on the real opener buff. Separate readiness indicators and actual proc/buff states; no invented triggers.
+• Three radial combo point styles: Diamond, Orb and Shank Blade. Strong, adjustable violet Premeditation ready pulse, confirmed Premeditation points in violet, confirmed Boot Knife points in crimson. Grey unavailable outline and readable cooldown timer; four orientations and customizable positioning.
+• Four Energy Halo designs: Low Profile, Blade Crescent, Ground Sweep and Double Trace. Adjustable width, height, position and three thicknesses, optional numeric energy. Combat-only by default, with optional Stealth visibility.
+• Optional missing-poison reminder with independent main/off-hand labels (MH / OH). Hides when all applicable weapons are coated. No automatic application.
+• Searchable spell/artwork gallery, individual size, opacity, positioning, lock, fade and pulse controls. Dedicated numeric timer settings with font, size, anchor, offset and preview.
+• Editable Canvas with grid, adjustable circular guide, center axes, snap modes and precise placement. Preview enabled indicators and arrange them before combat.
+• Optional read-only Blizzard Cooldown Manager import: Manual / CDM / Hybrid modes. Configure native selections in the Blizzard manager and use Fifth Point's own icon art for supported abilities. Availability depends on the client.
+• Six optional PvE/PvP starter profiles and safe text-code sharing; layout import optional.
+• English, Czech and German interface, with language switching in-game. Defaults and existing saved positions are preserved on update.
+
+INSTALLATION
+1. Fully close WoW and back up your WTF folder.
+2. Install the player ZIP, replacing the whole Interface/AddOns/FifthPoint folder. Do not install the GitHub source ZIP.
+3. Keep your SavedVariables. Click the minimap icon or enter /fifth outside combat.
+4. Open Auras, Resource HUD or Energy Halo, enable the options you want and use Canvas to arrange them.
+
+COMPATIBILITY AND SUPPORT
+Fifth Point targets WoW Forever 1.60.1 (Interface 16001). It is display-only, never casts spells, changes action bars or automates combat. Where client information is restricted, uncertain indicators hide rather than inventing readiness or values. Native restricted resource rendering is used only when supported. Other game clients/versions are not claimed.
+If you encounter a problem, include the first Lua error, /fifth audit output, client version and reproduction steps. The graphics gallery contains actual packaged asset previews and AI-assisted promotional illustrations. Illustrations are not live gameplay screenshots.
+
+All new media is original custom artwork, not redistributed Blizzard game icon textures. Fifth Point began from the MIT-licensed SpellActivationOverlay code by Ennvina (Vinny) and extensively expands the original Rogue signals into independently configurable HUDs, original artwork, Canvas, resources, profiles and localization. It does not require the original addon. Original copyright and license are retained in LICENSE.
+Upstream project: https://www.curseforge.com/wow/addons/spellactivationoverlay
+Independent community project; not affiliated with Blizzard Entertainment.

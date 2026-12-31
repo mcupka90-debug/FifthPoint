@@ -1,0 +1,6 @@
+Fifth Point 0.11.7 Beta (test build)
+
+- Six proc-only signature aura designs with responsive ring curvature and smaller top versions.
+- Ghostly + Garrote barbed wire. Keep every original glyph; non-proc signatures migrate to compact icons.
+- Existing combat logic, CDM, Combo Points, Energy Halo, Poison Reminder and saved settings retained.
+- Live Forever 1.60.1 / 16001 test required. Not yet submitted to CurseForge.

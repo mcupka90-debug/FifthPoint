@@ -1,0 +1,5 @@
+Fifth Point 0.10.5 Beta
+- New Ghostly Strike + Garrote and Ghostly Strike + Ambush icon and aura choices.
+- Uses the actual Ghostly Strike opener buff with the existing numeric timer.
+- Choosing combined art turns off duplicate legacy opener overlays.
+- Canvas alignment guides from 0.10.4 included and existing layouts preserved.

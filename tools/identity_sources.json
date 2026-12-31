@@ -1,0 +1,675 @@
+{
+  "sinister_strike": {
+    "spellName": "Sinister Strike",
+    "spellID": 11294,
+    "referenceSpellID": 11294,
+    "referenceIcon": "spell_shadow_ritualofsacrifice",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-sinister-strike",
+    "iconURL": "https://wowfdb.com/icons/spell_shadow_ritualofsacrifice.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "violet",
+    "identityPaletteRGB": [
+      0.7,
+      0.3,
+      0.88
+    ],
+    "artSource": "approved-100/glyph_sinister_strike.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-01.png"
+  },
+  "backstab": {
+    "spellName": "Backstab",
+    "spellID": 25300,
+    "referenceSpellID": 25300,
+    "referenceIcon": "ability_backstab",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-backstab",
+    "iconURL": "https://wowfdb.com/icons/ability_backstab.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "red",
+    "identityPaletteRGB": [
+      0.83,
+      0.16,
+      0.12
+    ],
+    "artSource": "approved-100/glyph_backstab.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-01.png"
+  },
+  "shank": {
+    "spellName": "Shank",
+    "spellID": 1329549,
+    "referenceSpellID": 1329549,
+    "referenceIcon": "ability_theblackarrow",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-shank",
+    "iconURL": "https://wowfdb.com/icons/ability_theblackarrow.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "violet",
+    "identityPaletteRGB": [
+      0.7,
+      0.3,
+      0.88
+    ],
+    "artSource": "approved-100/glyph_shank.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-01.png"
+  },
+  "ghostly": {
+    "spellName": "Ghostly Strike",
+    "spellID": 14278,
+    "referenceSpellID": 14278,
+    "referenceIcon": "spell_shadow_curse",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-ghostly-strike",
+    "iconURL": "https://wowfdb.com/icons/spell_shadow_curse.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "activeSpellID": 1329326,
+    "activeIcon": "spell_holy_removecurse",
+    "activeSource": "https://www.wowhead.com/forever/spell=1329326",
+    "activeIconURL": "https://wowfdb.com/icons/spell_holy_removecurse.jpg",
+    "identityPalette": "violet",
+    "identityPaletteRGB": [
+      0.7,
+      0.3,
+      0.88
+    ],
+    "artSource": "approved-100/glyph_ghostly.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-02.png"
+  },
+  "ambush": {
+    "spellName": "Ambush",
+    "spellID": 11269,
+    "referenceSpellID": 11269,
+    "referenceIcon": "ability_rogue_ambush",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-ambush",
+    "iconURL": "https://wowfdb.com/icons/ability_rogue_ambush.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "gold",
+    "identityPaletteRGB": [
+      0.95,
+      0.58,
+      0.13
+    ],
+    "artSource": "approved-100/glyph_ambush.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-01.png"
+  },
+  "garrote": {
+    "spellName": "Garrote",
+    "spellID": 11290,
+    "referenceSpellID": 11290,
+    "referenceIcon": "ability_rogue_garrote",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-garrote",
+    "iconURL": "https://wowfdb.com/icons/ability_rogue_garrote.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "red",
+    "identityPaletteRGB": [
+      0.83,
+      0.16,
+      0.12
+    ],
+    "artSource": "approved-100/glyph_garrote.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-04.png"
+  },
+  "hemorrhage": {
+    "spellName": "Hemorrhage",
+    "spellID": 16511,
+    "referenceSpellID": 16511,
+    "referenceIcon": "spell_shadow_lifedrain",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-hemorrhage",
+    "iconURL": "https://wowfdb.com/icons/spell_shadow_lifedrain.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "red",
+    "identityPaletteRGB": [
+      0.83,
+      0.16,
+      0.12
+    ],
+    "artSource": "approved-100/glyph_hemorrhage.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-01.png"
+  },
+  "mutilate": {
+    "spellName": "Mutilate",
+    "spellID": 1241584,
+    "referenceSpellID": 1241584,
+    "referenceIcon": "ability_rogue_deadlybrew",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-mutilate",
+    "iconURL": "https://wowfdb.com/icons/ability_rogue_deadlybrew.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "green",
+    "identityPaletteRGB": [
+      0.46,
+      0.76,
+      0.22
+    ],
+    "artSource": "approved-100/glyph_mutilate.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-01.png"
+  },
+  "eviscerate": {
+    "spellName": "Eviscerate",
+    "spellID": 31016,
+    "referenceSpellID": 31016,
+    "referenceIcon": "ability_rogue_eviscerate",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-eviscerate",
+    "iconURL": "https://wowfdb.com/icons/ability_rogue_eviscerate.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "red",
+    "identityPaletteRGB": [
+      0.83,
+      0.16,
+      0.12
+    ],
+    "artSource": "approved-100/glyph_eviscerate.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-01.png"
+  },
+  "rupture": {
+    "spellName": "Rupture",
+    "spellID": 11275,
+    "referenceSpellID": 11275,
+    "referenceIcon": "ability_rogue_rupture",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-rupture",
+    "iconURL": "https://wowfdb.com/icons/ability_rogue_rupture.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "red",
+    "identityPaletteRGB": [
+      0.83,
+      0.16,
+      0.12
+    ],
+    "artSource": "approved-100/glyph_rupture.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-01.png"
+  },
+  "deathmark": {
+    "spellName": "Death Mark",
+    "spellID": 1325758,
+    "referenceSpellID": 1325758,
+    "referenceIcon": "ability_creature_cursed_02",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-death-mark",
+    "iconURL": "https://wowfdb.com/icons/ability_creature_cursed_02.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "red",
+    "identityPaletteRGB": [
+      0.83,
+      0.16,
+      0.12
+    ],
+    "artSource": "approved-100/glyph_deathmark.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-02.png"
+  },
+  "expose_armor": {
+    "spellName": "Expose Armor",
+    "spellID": 11198,
+    "referenceSpellID": 11198,
+    "referenceIcon": "ability_warrior_riposte",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-expose-armor",
+    "iconURL": "https://wowfdb.com/icons/ability_warrior_riposte.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "blue",
+    "identityPaletteRGB": [
+      0.33,
+      0.58,
+      0.86
+    ],
+    "artSource": "approved-100/glyph_expose_armor.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-01.png"
+  },
+  "blind": {
+    "spellName": "Blind",
+    "spellID": 2094,
+    "referenceSpellID": 2094,
+    "referenceIcon": "spell_shadow_mindsteal",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-blind",
+    "iconURL": "https://wowfdb.com/icons/spell_shadow_mindsteal.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "dust",
+    "identityPaletteRGB": [
+      0.81,
+      0.65,
+      0.49
+    ],
+    "artSource": "approved-100/glyph_blind.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-03.png"
+  },
+  "gouge": {
+    "spellName": "Gouge",
+    "spellID": 11286,
+    "referenceSpellID": 11286,
+    "referenceIcon": "ability_gouge",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-gouge",
+    "iconURL": "https://wowfdb.com/icons/ability_gouge.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "red",
+    "identityPaletteRGB": [
+      0.83,
+      0.16,
+      0.12
+    ],
+    "artSource": "approved-100/glyph_gouge.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-03.png"
+  },
+  "sap": {
+    "spellName": "Sap",
+    "spellID": 11297,
+    "referenceSpellID": 11297,
+    "referenceIcon": "ability_sap",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-sap",
+    "iconURL": "https://wowfdb.com/icons/ability_sap.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "violet",
+    "identityPaletteRGB": [
+      0.7,
+      0.3,
+      0.88
+    ],
+    "artSource": "approved-100/glyph_sap.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-03.png"
+  },
+  "cheap_shot": {
+    "spellName": "Cheap Shot",
+    "spellID": 1833,
+    "referenceSpellID": 1833,
+    "referenceIcon": "ability_cheapshot",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-cheap-shot",
+    "iconURL": "https://wowfdb.com/icons/ability_cheapshot.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "blue",
+    "identityPaletteRGB": [
+      0.33,
+      0.58,
+      0.86
+    ],
+    "artSource": "approved-100/glyph_cheap_shot.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-03.png"
+  },
+  "kidney_shot": {
+    "spellName": "Kidney Shot",
+    "spellID": 8643,
+    "referenceSpellID": 8643,
+    "referenceIcon": "ability_rogue_kidneyshot",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-kidney-shot",
+    "iconURL": "https://wowfdb.com/icons/ability_rogue_kidneyshot.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "red",
+    "identityPaletteRGB": [
+      0.83,
+      0.16,
+      0.12
+    ],
+    "artSource": "approved-100/glyph_kidney_shot.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-03.png"
+  },
+  "kick": {
+    "spellName": "Kick",
+    "spellID": 1769,
+    "referenceSpellID": 1769,
+    "referenceIcon": "ability_kick",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-kick",
+    "iconURL": "https://wowfdb.com/icons/ability_kick.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "olive",
+    "identityPaletteRGB": [
+      0.6,
+      0.66,
+      0.35
+    ],
+    "artSource": "approved-100/glyph_kick.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-03.png"
+  },
+  "distract": {
+    "spellName": "Distract",
+    "spellID": 1725,
+    "referenceSpellID": 1725,
+    "referenceIcon": "ability_rogue_distract",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-distract",
+    "iconURL": "https://wowfdb.com/icons/ability_rogue_distract.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "violet",
+    "identityPaletteRGB": [
+      0.7,
+      0.3,
+      0.88
+    ],
+    "artSource": "approved-100/glyph_distract.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-03.png"
+  },
+  "feint": {
+    "spellName": "Feint",
+    "spellID": 25302,
+    "referenceSpellID": 25302,
+    "referenceIcon": "ability_rogue_feint",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-feint",
+    "iconURL": "https://wowfdb.com/icons/ability_rogue_feint.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "blue",
+    "identityPaletteRGB": [
+      0.33,
+      0.58,
+      0.86
+    ],
+    "artSource": "approved-100/glyph_feint.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-03.png"
+  },
+  "evasion": {
+    "spellName": "Evasion",
+    "spellID": 5277,
+    "referenceSpellID": 5277,
+    "referenceIcon": "spell_shadow_shadowward",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-evasion",
+    "iconURL": "https://wowfdb.com/icons/spell_shadow_shadowward.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "violet",
+    "identityPaletteRGB": [
+      0.7,
+      0.3,
+      0.88
+    ],
+    "artSource": "approved-100/glyph_evasion.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-03.png"
+  },
+  "sprint": {
+    "spellName": "Sprint",
+    "spellID": 11305,
+    "referenceSpellID": 11305,
+    "referenceIcon": "ability_rogue_sprint",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-sprint",
+    "iconURL": "https://wowfdb.com/icons/ability_rogue_sprint.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "gold",
+    "identityPaletteRGB": [
+      0.95,
+      0.58,
+      0.13
+    ],
+    "artSource": "approved-100/glyph_sprint.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-04.png"
+  },
+  "vanish": {
+    "spellName": "Vanish",
+    "spellID": 1857,
+    "referenceSpellID": 1857,
+    "referenceIcon": "ability_vanish",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-vanish",
+    "iconURL": "https://wowfdb.com/icons/ability_vanish.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "slate",
+    "identityPaletteRGB": [
+      0.53,
+      0.61,
+      0.68
+    ],
+    "artSource": "approved-100/glyph_vanish.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-04.png"
+  },
+  "stealth": {
+    "spellName": "Stealth",
+    "spellID": 1787,
+    "referenceSpellID": 1787,
+    "referenceIcon": "ability_stealth",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-stealth",
+    "iconURL": "https://wowfdb.com/icons/ability_stealth.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "green",
+    "identityPaletteRGB": [
+      0.46,
+      0.76,
+      0.22
+    ],
+    "artSource": "approved-100/glyph_stealth.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-04.png"
+  },
+  "prep": {
+    "spellName": "Preparation",
+    "spellID": 14185,
+    "referenceSpellID": 14185,
+    "referenceIcon": "spell_shadow_antishadow",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-preparation",
+    "iconURL": "https://wowfdb.com/icons/spell_shadow_antishadow.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "violet",
+    "identityPaletteRGB": [
+      0.7,
+      0.3,
+      0.88
+    ],
+    "artSource": "approved-100/glyph_prep.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-04.png"
+  },
+  "premeditation": {
+    "spellName": "Premeditation",
+    "spellID": 14183,
+    "referenceSpellID": 14183,
+    "referenceIcon": "spell_shadow_possession",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-premeditation",
+    "iconURL": "https://wowfdb.com/icons/spell_shadow_possession.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "violet",
+    "identityPaletteRGB": [
+      0.7,
+      0.3,
+      0.88
+    ],
+    "artSource": "approved-100/glyph_premeditation.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-04.png"
+  },
+  "cold": {
+    "spellName": "Cold Blood",
+    "spellID": 14177,
+    "referenceSpellID": 14177,
+    "referenceIcon": "spell_ice_lament",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-cold-blood",
+    "iconURL": "https://wowfdb.com/icons/spell_ice_lament.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "teal",
+    "identityPaletteRGB": [
+      0.28,
+      0.77,
+      0.74
+    ],
+    "artSource": "approved-100/glyph_cold.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-02.png"
+  },
+  "snd": {
+    "spellName": "Slice and Dice",
+    "spellID": 6774,
+    "referenceSpellID": 6774,
+    "referenceIcon": "ability_rogue_slicedice",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-slice-and-dice",
+    "iconURL": "https://wowfdb.com/icons/ability_rogue_slicedice.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "gold",
+    "identityPaletteRGB": [
+      0.95,
+      0.58,
+      0.13
+    ],
+    "artSource": "approved-100/glyph_snd.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-01.png"
+  },
+  "flurry": {
+    "spellName": "Blade Flurry",
+    "spellID": 13877,
+    "referenceSpellID": 13877,
+    "referenceIcon": "ability_warrior_punishingblow",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-blade-flurry",
+    "iconURL": "https://wowfdb.com/icons/ability_warrior_punishingblow.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "gold",
+    "identityPaletteRGB": [
+      0.95,
+      0.58,
+      0.13
+    ],
+    "artSource": "approved-100/glyph_flurry.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-02.png"
+  },
+  "rush": {
+    "spellName": "Adrenaline Rush",
+    "spellID": 13750,
+    "referenceSpellID": 13750,
+    "referenceIcon": "spell_shadow_shadowworddominate",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-adrenaline-rush",
+    "iconURL": "https://wowfdb.com/icons/spell_shadow_shadowworddominate.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "gold",
+    "identityPaletteRGB": [
+      0.95,
+      0.58,
+      0.13
+    ],
+    "artSource": "approved-100/glyph_rush.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-02.png"
+  },
+  "riposte": {
+    "spellName": "Riposte",
+    "spellID": 14251,
+    "referenceSpellID": 14251,
+    "referenceIcon": "ability_warrior_challange",
+    "sourcePage": "https://wowfdb.com/classes/rogue/abilities/#s-riposte",
+    "iconURL": "https://wowfdb.com/icons/ability_warrior_challange.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "gold",
+    "identityPaletteRGB": [
+      0.95,
+      0.58,
+      0.13
+    ],
+    "artSource": "approved-100/glyph_riposte.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-02.png"
+  },
+  "remorseless": {
+    "spellName": "Remorseless Attacks",
+    "spellID": 14143,
+    "referenceSpellID": 14143,
+    "referenceIcon": "ability_fiegndead",
+    "sourcePage": "https://www.wowhead.com/forever/spell=14143",
+    "iconURL": "https://wowfdb.com/icons/ability_fiegndead.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "green",
+    "identityPaletteRGB": [
+      0.46,
+      0.76,
+      0.22
+    ],
+    "artSource": "approved-100/glyph_remorseless.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-02.png"
+  },
+  "poised": {
+    "spellName": "Poised",
+    "spellID": 1328826,
+    "referenceSpellID": 1328826,
+    "referenceIcon": "ability_rogue_fleetfooted",
+    "sourcePage": "https://www.wowhead.com/forever/spell=1328826",
+    "iconURL": "https://wowfdb.com/icons/ability_rogue_fleetfooted.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "blue",
+    "identityPaletteRGB": [
+      0.33,
+      0.58,
+      0.86
+    ],
+    "artSource": "approved-100/glyph_poised.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-04.png"
+  },
+  "venom": {
+    "spellName": "Venom",
+    "spellID": 1310703,
+    "referenceSpellID": 1310703,
+    "referenceIcon": "inv_sword_31",
+    "sourcePage": "https://www.wowhead.com/forever/spell=1310703",
+    "iconURL": "https://wowfdb.com/icons/inv_sword_31.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "identityPalette": "green",
+    "identityPaletteRGB": [
+      0.46,
+      0.76,
+      0.22
+    ],
+    "artSource": "approved-100/glyph_venom.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-04.png"
+  },
+  "boot_knife": {
+    "spellName": "Boot Knife",
+    "spellID": 1329285,
+    "referenceSpellID": 1329286,
+    "referenceIcon": "inv_sword_32",
+    "sourcePage": "https://www.wowhead.com/forever/spell=1329286",
+    "iconURL": "https://wowfdb.com/icons/inv_sword_32.jpg",
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels",
+    "note": "Live 1329285 active spell icon is temp placeholder. Talent 1329286 and PTR active spell use inv_sword_32.",
+    "activeSource": "https://www.wowhead.com/forever/spell=1329285",
+    "ptrSource": "https://www.wowhead.com/forever-ptr/spell=1329285",
+    "identityPalette": "violet",
+    "identityPaletteRGB": [
+      0.7,
+      0.3,
+      0.88
+    ],
+    "artSource": "approved-100/glyph_boot_knife.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-04.png"
+  },
+  "ghostly_ambush": {
+    "spellName": "Ghostly Ambush",
+    "identityPalette": "violet",
+    "identityPaletteRGB": [
+      0.7,
+      0.3,
+      0.88
+    ],
+    "artSource": "approved-100/glyph_ghostly_ambush.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-02.png",
+    "referenceSpellIDs": [
+      14278,
+      8676
+    ],
+    "activeSpellID": 1329326,
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels"
+  },
+  "ghostly_garrote": {
+    "spellName": "Ghostly Garrote",
+    "identityPalette": "violet",
+    "identityPaletteRGB": [
+      0.7,
+      0.3,
+      0.88
+    ],
+    "artSource": "approved-100/glyph_ghostly_garrote.png",
+    "approvedConcept": true,
+    "approvedBoard": "FifthPoint-Rogue-Warlock-Style-02.png",
+    "referenceSpellIDs": [
+      14278,
+      703
+    ],
+    "activeSpellID": 1329326,
+    "assetUse": "user-approved original painted interpretation of actual Forever Rogue spell motif; no Blizzard icon pixels"
+  }
+}

@@ -1,0 +1,2 @@
+# Approved 1.0 combo point artwork
+These two original review boards are the approved artwork for the 1.0 painterly combo points and revised independent Premeditation ready effect. `python tools/build_combo_painterly.py` extracts all 12 painted states and derives the external halo's measured falloff from the revised board, aligned to the extracted silhouette. The independent ready halo uses a 1.32× render quad. No new art or synthetic CP states are substituted. The earlier builders and source art are historical and are not the current 1.0 CP generation command.

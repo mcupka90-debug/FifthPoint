@@ -1,0 +1,6 @@
+Fifth Point 0.11.6 Beta (test build)
+
+- Replace the Poison Reminder drop with the approved 3C painted green ampoule.
+- Optional MH label on the left, OH label on the right. Only missing weapon coatings are labeled.
+- Existing saved profiles, poison detection, cooldowns and Energy Halo unchanged.
+- Live Forever 1.60.1 / 16001 test required. Not yet submitted to CurseForge.

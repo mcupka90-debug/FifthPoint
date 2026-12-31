@@ -1,0 +1,4 @@
+Fifth Point 0.10.6 Beta
+- New fused Ghostly Strike + Garrote/Ambush artwork replaces the earlier layered concept.
+- Six independently painted glyph/side/top sprites and aligned localized glow masks.
+- Existing opener detection, settings and Canvas layout preserved.

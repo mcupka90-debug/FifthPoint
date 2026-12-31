@@ -1,0 +1,1 @@
+0.11.9 Beta: smaller hi-res proc texture pages; same 248px sprite resolution, continuous thickness scaling and retained alpha.

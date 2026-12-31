@@ -1,0 +1,2 @@
+Fifth Point 0.11.8 Beta (test build)
+Sharper proc signatures at larger scales, smoother ring-aware size adjustment, unchanged aura artwork and triggers.

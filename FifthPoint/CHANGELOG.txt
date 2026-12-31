@@ -1,0 +1,258 @@
+Fifth Point 1.0.0 — Release
+- Unified original hand-painted visual identity: hooded Rogue / twin-dagger logo, 37 glyphs, six coherent narrow side/top Signature Aura pairs and the top-only Boot Knife aura.
+- Painted Diamond, Orb and Shank Blade combo points with independently visible stronger violet Premeditation glow, gold ordinary points, purple confirmed Premeditation gains and red confirmed Boot Knife gains.
+- Four painted Energy Halo designs (three thicknesses each); Ground Sweep follows the original deeper segmented arc with subtle inward radial light. Existing controls, fill logic and geometry are preserved.
+- German localization, in addition to English and Czech; language cycles and /fifth de, bundled fonts and localized search.
+- Removed experimental Rotation HUD, supporting settings and controls. Legacy rotation records are ignored during profile imports. Independent finisher threshold cues remain.
+- Existing spell indicators, per-character settings, checked-only Canvas, shared circular guides, CDM and poison reminder preserved. Crusader remains retired.
+- Updated release documentation and illustrated guide. Display-only; no automatic casts, targeting or poison application.
+- Target client: WoW Forever 1.60.1 / Interface 16001. Automated verification does not substitute for an in-game check.
+
+Fifth Point 0.13.1 Beta
+- Updated Gouge artwork with a dimensional, readable silhouette.
+- Rotation HUD: editable manual spell priority alongside specialization presets; restricted combat states display conditional hints rather than a false confirmation of readiness.
+
+Fifth Point 0.13.0 Beta
+- New approved 37 glyphs and parenthesis-shaped electric/smoke signature art; six side/top pairs and top-only Boot Knife. Crusader removed.
+- Optional single-target PvE Rotation HUD: specialization-based observed priorities, size/spacing/position and preview. No automatic casts or guaranteed prediction.
+- Confirmed Boot Knife gained combo points red; Premeditation remains violet. Empty CP hide outside combat except Stealth by default. CP and poison reminders hide with major stock panels.
+- Saved positions/profile compatibility retained.
+
+Fifth Point 0.12.1 Beta
+- Seven independently authored centered side and top aura pairs from the approved new concept set. No rotated side assets for top; short top length is approximately 63% of side length.
+- True-alpha 512px sprites with soft, color-matched glow; shared ring only guides placement. Existing spell states and settings unchanged.
+
+Fifth Point 0.12.0 Beta
+- Complete original painted crescents, including upper sweep and lower tail; no curvature warping or atlas interpolation. Linear size and direct width control. Side and top are the same seamless artwork.
+- Slice and Dice (active buff) has its own selectable gold/red Signature Aura again; ready icon remains separate.
+- Original high-resolution art on 512px textures, far smaller than previous multi-variant atlases.
+
+Fifth Point 0.11.9 Beta
+- Compact high-resolution proc atlas pages retain every 248px curvature tile at five thickness anchors, with continuous radial interpolation and curvature compensation for intermediate thickness settings.
+- Near-lossless RGB precision packing (at most 2/255 per RGB channel); original alpha and artwork resolution unchanged.
+- Smaller active texture pages and no additional render regions or recurring combat work.
+
+Fifth Point 0.11.8 Beta
+- Doubled the source resolution of all six proc signatures (248 x 248 usable pixels per curvature/thickness tile).
+- Smooth ring-aware size scaling: 70%, 100% and larger settings no longer hit the old abrupt cap.
+- Original spell glyphs, positions, proc logic and profile settings are unchanged.
+- At very small ring radii, enlarge the shared ring or detach the aura for more room.
+
+Fifth Point 0.11.7 Beta
+• Six redesigned proc signature choices: Riposte, Ghostly Strike, Remorseless
+  Attacks, Crusader and fused Ghostly + Garrote/Ambush alternatives.
+• Narrow circular art: taller sides, smaller top/bottom; curvature responds
+  to shared HUD radius, with independently adjustable thickness. Garrote has
+  the approved barbed crimson wire. All original 38 glyphs stay intact.
+• Non-proc signature choices converted to single icons with position/visibility
+  preserved; character profiles and old share codes migrate safely.
+• Existing CDM, Combo Points/Premeditation, Energy Halo and Poison Reminder
+  behavior unchanged. Separate test beta; live rendering not yet verified.
+
+Fifth Point 0.11.6 Beta
+• Poison Reminder: replace Venom Drop with the approved 3C painted green ampoule.
+• Independent hand labels: MH left, OH right; only missing weapons show labels.
+  Both coated still hides the indicator; existing size, position, pulse and
+  visibility settings are retained. Poison detection and other HUDs unchanged.
+• Separate test beta; live rendering remains to be verified.
+
+Fifth Point 0.11.5 Beta
+• Fix Blizzard Cooldown Manager import: use the settings frame's initialized
+  provider rather than the uninitialized standalone global; use a strictly
+  read-only active-layout snapshot if the viewer cache is dirty.
+• Preserve selected categories/order and hidden items; include source/status
+  in Cooldowns settings and /fifth audit. No Blizzard/Ellesmere UI changes.
+• Existing alert rules, Energy Halo, poison reminder, language and layouts
+  are unchanged. Live CDM verification remains required. Separate test beta.
+
+Fifth Point 0.11.4 Beta
+• Energy Halo: four selectable open target-ring designs – Low Profile,
+  Blade Crescent (default), Ground Sweep and Double Trace.
+• All four support three thicknesses, a precise numeric display and shared
+  readable/native restricted-power fill. Position, width, height, combat-only/Stealth,
+  optional number and existing settings remain.
+• Style thumbnails and instant preview on Energy Halo tab; profile layout
+  export/import includes the selected design. Czech and English labels.
+• Live client verification remains required. Separate test beta.
+
+Fifth Point 0.11.3 Beta
+• Czech text: strong UI region references, explicit tab/checkbox metrics and rebuilt translated text.
+• Standard Noto Sans with verified font readback; Noto Sans Display fallback for failed font loads.
+  All four licensed fonts include Czech characters; readable Czech transliteration as last resort.
+• Energy Halo behavior, English font selection and configured timers unchanged.
+• Live-client rendering still requires verification.
+
+Fifth Point 0.11.2 Beta
+• Energy Halo: native curve-driven fill when the client restricts energy in combat.
+  Independent refresh and /fifth audit state; no changes to other add-ons.
+• Czech UI: licensed Noto Sans Display font with full Czech diacritics.
+  English and configured numeric timer fonts are unchanged.
+• Live-client verification is still required; test build, not a CurseForge upload.
+
+Fifth Point 0.11.1 Beta
+• Energy Halo: an independent, screen-space open amber ellipse with resource
+  fill, optional number, adjustable position, width, height and thickness.
+  Visible only during combat by default, with optional Stealth visibility
+  before combat. Original resource display and saved layouts remain.
+• Optional Poison Reminder: one universal painted Venom Drop glyph (no
+  exclamation, no extra combat aura). Shows when an applicable equipped
+  weapon is missing poison, optionally indicates MH/OH, can pulse gently.
+  Disappears when all monitored weapons are coated. Display only.
+• Both new features are optional and preserve older settings on upgrade.
+  New settings in English and Czech; live game test remains required.
+• This is a separate test beta, not a CurseForge upload.
+
+Fifth Point 0.11.0 Beta
+• Resource HUD: select Diamond (original/default), Orb or Shank Blade.
+  All three have aligned filled, empty, blue-violet gained and glow masks.
+  Existing positions, sizes, orientations and Premeditation behavior remain.
+• Optional Blizzard Cooldown Manager row: Manual, CDM or Hybrid mode.
+  Reads available selected categories without modifying Blizzard/EllesmereUI.
+  Independent icon layout, timers, ready glow and restricted-data fallback.
+• Profile export/import via a bounded text code; optionally import layout.
+  Six manual Rogue PvP/PvE presets, existing positions and Energy preserved.
+• English/Czech controls for new features. No poison reminder or new Power
+  Bar; existing optional Energy settings remain unchanged.
+• Live-client testing of CDM visibility and restricted cooldowns is required.
+
+Fifth Point 0.10.7 Beta
+• Czech interface available alongside English, with immediate switching
+  via the editor header, Options, /fifth cz and /fifth en.
+• Localized controls, settings, descriptions, gallery, Canvas, previews,
+  tooltips and status; original spell names and internal IDs retained.
+• Search recognizes Czech and English labels without case or diacritics.
+• Per-character language preference and a Czech quick-start guide.
+• All Ghostly, Canvas, timer and resource behavior from 0.10.6 retained.
+
+Fifth Point 0.10.6 Beta
+• Replaced all six combined Ghostly Strike opener paintings with the
+  approved fused designs: Garrote wire wraps the violet dagger grip,
+  Ambush's golden slash flows directly from the purple blade.
+• Crisp original transparent art and restrained localized violet blade
+  emission; red wire and amber slash retain their material color.
+• Same texture identifiers, aura triggers, layout, timer, and saved
+  settings as 0.10.5. Canvas and Resource HUD unchanged.
+
+Fifth Point 0.10.5 Beta
+• Ghostly Strike can use combined Garrote or Ambush art, as an icon or
+  signature aura. Both are variants of the same opener-buff indicator.
+• Selecting a combination enables Ghostly Strike and turns off its
+  duplicate legacy opener alerts; separate readiness alerts stay optional.
+• Uses the actual native Ghostly Strike opener aura (1329326), not a
+  second speculative cooldown or cast. Range, Energy and facing still apply.
+• Original Ghostly artwork remains selectable; layout and timers still
+  work with all variants. Canvas guides from 0.10.4 retained.
+
+Fifth Point 0.10.4 Beta
+• Canvas-only alignment guides: optional square grid, gold dotted circle
+  and center axes, configurable spacing, radius and X/Y center.
+• Snap off / Grid / Ring / Axis while dragging unlocked effects.
+• Quick Center, Top, Bottom, Left, Right placement for a selected aura
+  or Resource HUD; Pair fits mirrored signature centers to the guide ring.
+• Guide settings persist separately from existing aura and resource offsets.
+  Guides disappear on leaving Canvas, stopping preview, or entering combat.
+• Preserves Forever 1.60.1 / Interface 16001 and previous beta graphics.
+
+Fifth Point 0.10.3 Beta
+• Removed all graphical aura/cooldown timer bars and segment artwork.
+• Added numeric countdowns with independent font, font size, anchor,
+  horizontal/vertical position, moving preview and a dedicated Timers tab.
+• Retuned Premeditation to cool blue-violet and color confirmed gained
+  combo points purple, up to the actual count received and not above 5.
+• Radial diamonds now point inward on all four placements.
+• Stealth (active) indicator enabled by default; updates outside combat
+  and in combat from readable state or the native aura fallback.
+• Updated editor with Blizzard-inspired frame, dark blue-black panels,
+  gilded details and spell artwork thumbnails.
+• Compatible with Forever 1.60.1 / Interface 16001; retains 71619
+  restricted-value guards. Automated simulation is not live game QA.
+
+0.10.2-beta
+- Premeditation: prominent pulsing violet halo behind all five resource
+  diamonds when learned and usable, without covering actual combo points.
+- Adjustable 25–100% intensity and independent pulse, timer and pre-combat
+  visibility toggles. A grey edge and real remaining cooldown (when
+  readable) replace the glow until usable; no fabricated live duration.
+- Preview enabled and Options > Preview cooldown show both states.
+
+0.10.1-beta
+- One visual style: legacy faction themes/palette/tints removed; all
+  custom positions, sizes, enabled choices and timings retained where applicable.
+- Newly painted slender combo diamonds with subtle violet/grey Premeditation
+  edge; no standalone Premeditation alert or cast-window estimate.
+- Darker material pigment and crisp edges on Ghostly Strike, Backstab,
+  Rupture and Expose Armor for pale backgrounds.
+- Searchable spell and artwork lists, explicit icon/aura availability,
+  direct own icon/signature shortcuts and artwork filters.
+- Gold segmented timer follows signature geometry. Client-native duration
+  clips the arc texture when times are restricted; clear sample in Options.
+
+0.10.0-beta
+- Entire spell identity gallery redrawn from familiar Forever Rogue
+  icon motifs and colors: 36 original glyphs, 17 signature auras with
+  separately shaped side/top art; generic retired blades removed.
+- Better contrast on pale terrain: restrained colored glow with
+  stable painted material, no black backing.
+- Shared adjustable circular radius and center; slim side auras and
+  compact top forms, individual layout still supported.
+- Real optional graphical Arc/Bar timers, independent numeric seconds;
+  native status fallback for restricted duration, no invented values.
+- Curved original combo points with optional energy arc, four positions
+  and configurable finisher threshold hints (3/5 by default).
+- Maintains 0.9.3 native secret boolean hotfix and checked-only Canvas.
+- Profile ring migration keeps existing flags, custom art selections
+  and manual positions where applicable.
+
+0.9.3-beta
+- Fix repeated Lua error on WoW Forever 1.60.1 build 71619: native aura
+  visibility can be a secret boolean. Native visibility is no longer
+  queried by the pulse ticker; protected frame state is read safely.
+- Also guard protected action-bar visibility/forbidden checks.
+- Regression simulation exercises 1100 native light updates and
+  preserves pulse and readable expiry fading. No profile/art changes.
+
+0.9.2-beta
+- Increased readability of the original painted glyphs, blade styles,
+  Signature Auras and lit combo points.
+- Colorized localized emissive overlays, without opaque black backing.
+- Separate glow selection and light-only pulse; the base art stays static.
+- Cooldowns suppress glow; readable expiry fades both art and light.
+- Checked-only Canvas and smaller defaults retained from 0.9.1.
+
+0.9.1-beta
+- Canvas previews and group placement only for checked auras.
+- Reduced default glyph, signature and combo HUD sizes; retained custom
+  size and position settings.
+- Removed 93 unused or redundant theme textures and two utility readiness
+  rows; 36 selectable ability glyphs per theme remain.
+- Full catalog preview remains available through the explicit slash command.
+
+0.9.0-beta
+- Three original themes: Ironworn, Classic Painted, Bonefang.
+- Removed the previous Blizzard overlays and bundled alert sound.
+- 267 transparent, power-of-two themed runtime textures, new logo and
+  short original notification sound.
+- 51 individually configurable readiness, active, proc and cast-window
+  signals. 60 glyphs, six blade styles (side/top) and eight signature
+  graphics in every theme.
+- New 960x720 (4:3) editor with four tabs, paged spell list, artwork
+  previews, theme selection and compact Canvas mode.
+- Five themed combo blades, configurable position, size, combat-only,
+  lock, and full-combo pulse. Explicitly hide unavailable counts.
+- Per-spell cooldown dimming, independent seconds, pulsing, and fade
+  over the selected final 1-5 seconds of readable timed effects.
+- Premeditation ready/cooldown and separate experimental cast window;
+  Death Mark ready and current-target debuff; real Poised/Venom/Boot Knife
+  buff IDs and expanded readiness/active catalog.
+- Schema 4: migrate existing schema 2 / 3 settings except old artwork.
+- Simulation tests only; in-client validation is required.
+
+0.8.1-beta
+- Test all, lock/unlock all, minimap settings shortcut.
+- 22 simulated cases.
+
+0.8.0-beta
+- Additional ability readiness cues, combat-only Shank, separate
+  Slice and Dice ready and active states, aspect correction.
+
+Earlier releases: see the prior source archives.

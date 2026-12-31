@@ -1,0 +1,1 @@
+0.12.0 Beta: long original painted crescent auras, no forced ring distortion, restored Slice and Dice active buff signature choice, reduced texture footprint.

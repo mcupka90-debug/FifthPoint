@@ -1,0 +1,230 @@
+{
+  "glyph_ghostly_ambush": {
+    "source": "art-source/approved-100/glyph_ghostly_ambush.png",
+    "approved_board": "FifthPoint-Rogue-Warlock-Style-02.png",
+    "source_sha256": "d27aecfd5aa557436a9b3704421865c190d588646f888625ce8402f10b116f65",
+    "base": {
+      "size": [
+        256,
+        256
+      ],
+      "alphaCoverage": 0.5648,
+      "maxAlpha": 255,
+      "sha256": "47f382e48c50d4971058ffd648e382706ed20a0e486ba0c9d441e9a25c65cf29"
+    },
+    "glow": {
+      "size": [
+        128,
+        128
+      ],
+      "alphaCoverage": 0.232,
+      "maxAlpha": 174,
+      "sha256": "f143ea0c54ecbf9c891f58fa2a8993f9fc121ffd86503e81da7cab5ff100b196"
+    },
+    "referenceSpellID": null,
+    "palette": "violet",
+    "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+  },
+  "glyph_ghostly_garrote": {
+    "source": "art-source/approved-100/glyph_ghostly_garrote.png",
+    "approved_board": "FifthPoint-Rogue-Warlock-Style-02.png",
+    "source_sha256": "52dc24efe9d93c3a21bc4068027bed1c0430296eebfa81d062325fe83be76aa1",
+    "base": {
+      "size": [
+        256,
+        256
+      ],
+      "alphaCoverage": 0.5293,
+      "maxAlpha": 255,
+      "sha256": "927d9b6049c1771aa404ec63e0d000bbec34589a49f7b2c3aa979d1926d5227e"
+    },
+    "glow": {
+      "size": [
+        128,
+        128
+      ],
+      "alphaCoverage": 0.1425,
+      "maxAlpha": 174,
+      "sha256": "7af16430a87dd7c08452a994e128b0444b4354830c0da219afd6e5b8a1004e7b"
+    },
+    "referenceSpellID": null,
+    "palette": "violet",
+    "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+  },
+  "signature_ghostly_ambush_side": {
+    "source": "art-source/approved-100/signature_ghostly_ambush_side.png",
+    "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+    "board_crop": [
+      56,
+      560,
+      239,
+      1110
+    ],
+    "source_sha256": "bc6fc66a5bf5f2274ca01b504a4b1f62d395686472f585e475c17162e2406cb6",
+    "base": {
+      "size": [
+        512,
+        512
+      ],
+      "alphaCoverage": 0.1413,
+      "maxAlpha": 255,
+      "sha256": "c81d661a419d30e2998a33d3f0f0a41b7a333ceca8897dfc8de7b7dfd2644b54"
+    },
+    "glow": {
+      "size": [
+        256,
+        256
+      ],
+      "alphaCoverage": 0.015,
+      "maxAlpha": 127,
+      "sha256": "c9a6f6592e0b1e9e167f7f111997554d37d16c29ac64559c6fcc0cc24fe5fcd3"
+    },
+    "size": [
+      512,
+      512
+    ],
+    "glow_size": [
+      256,
+      256
+    ],
+    "viewport": [
+      384,
+      512
+    ],
+    "transform": "exact user-approved painted parenthesis or top-only arch; unmatte and uniform scale only; identical normalized UV registration",
+    "base_sha256": "c81d661a419d30e2998a33d3f0f0a41b7a333ceca8897dfc8de7b7dfd2644b54",
+    "mask_sha256": "c9a6f6592e0b1e9e167f7f111997554d37d16c29ac64559c6fcc0cc24fe5fcd3"
+  },
+  "signature_ghostly_ambush_top": {
+    "source": "art-source/approved-100/signature_ghostly_ambush_top.png",
+    "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+    "board_crop": [
+      258,
+      665,
+      635,
+      803
+    ],
+    "source_sha256": "2772c5f1ac41fb6d579e8787c901b9c86a355cda748bacbd6e2211a41af5c511",
+    "base": {
+      "size": [
+        512,
+        512
+      ],
+      "alphaCoverage": 0.1353,
+      "maxAlpha": 255,
+      "sha256": "a438064a8be3577bb7355593c9a645a20dba509b26dbf4508f12b0274368e7f2"
+    },
+    "glow": {
+      "size": [
+        256,
+        256
+      ],
+      "alphaCoverage": 0.0107,
+      "maxAlpha": 121,
+      "sha256": "a0d77e86aa74d09285ff0f16bffebfd274753dc0a80f30cbea52b321f71df080"
+    },
+    "size": [
+      512,
+      512
+    ],
+    "glow_size": [
+      256,
+      256
+    ],
+    "viewport": [
+      512,
+      192
+    ],
+    "transform": "exact user-approved painted parenthesis or top-only arch; unmatte and uniform scale only; identical normalized UV registration",
+    "base_sha256": "a438064a8be3577bb7355593c9a645a20dba509b26dbf4508f12b0274368e7f2",
+    "mask_sha256": "a0d77e86aa74d09285ff0f16bffebfd274753dc0a80f30cbea52b321f71df080"
+  },
+  "signature_ghostly_garrote_side": {
+    "source": "art-source/approved-100/signature_ghostly_garrote_side.png",
+    "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+    "board_crop": [
+      750,
+      557,
+      935,
+      1110
+    ],
+    "source_sha256": "e761149fc4fcfe3857848400efa4a600219d9c5becf632b6b9fc7e8066f4b704",
+    "base": {
+      "size": [
+        512,
+        512
+      ],
+      "alphaCoverage": 0.1119,
+      "maxAlpha": 255,
+      "sha256": "b47900fa632bb9a0cb1daf9cd31d9773782caaa1a41781d4f20a335a5f8ae837"
+    },
+    "glow": {
+      "size": [
+        256,
+        256
+      ],
+      "alphaCoverage": 0.0067,
+      "maxAlpha": 127,
+      "sha256": "155e182821670c2d69274f0abe71a588e6bb5dacdeb1e5b7e1211ad1c0d566a4"
+    },
+    "size": [
+      512,
+      512
+    ],
+    "glow_size": [
+      256,
+      256
+    ],
+    "viewport": [
+      384,
+      512
+    ],
+    "transform": "exact user-approved painted parenthesis or top-only arch; unmatte and uniform scale only; identical normalized UV registration",
+    "base_sha256": "b47900fa632bb9a0cb1daf9cd31d9773782caaa1a41781d4f20a335a5f8ae837",
+    "mask_sha256": "155e182821670c2d69274f0abe71a588e6bb5dacdeb1e5b7e1211ad1c0d566a4"
+  },
+  "signature_ghostly_garrote_top": {
+    "source": "art-source/approved-100/signature_ghostly_garrote_top.png",
+    "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+    "board_crop": [
+      950,
+      680,
+      1310,
+      800
+    ],
+    "source_sha256": "3584d37dbbb025409e6eb1535e544e6e9c67c0026307788e2f6ba5837c3c01e9",
+    "base": {
+      "size": [
+        512,
+        512
+      ],
+      "alphaCoverage": 0.1149,
+      "maxAlpha": 255,
+      "sha256": "a6647bde7755b8eb7e5dd57fb6699eb98dbf9e79b399ea1a6672b3977a395531"
+    },
+    "glow": {
+      "size": [
+        256,
+        256
+      ],
+      "alphaCoverage": 0.0007,
+      "maxAlpha": 38,
+      "sha256": "72d0dc2b2b9ab2f8370c67dfaf6be073ff81dc1c71de5e628ac822f2a31fa8d8"
+    },
+    "size": [
+      512,
+      512
+    ],
+    "glow_size": [
+      256,
+      256
+    ],
+    "viewport": [
+      512,
+      192
+    ],
+    "transform": "exact user-approved painted parenthesis or top-only arch; unmatte and uniform scale only; identical normalized UV registration",
+    "base_sha256": "a6647bde7755b8eb7e5dd57fb6699eb98dbf9e79b399ea1a6672b3977a395531",
+    "mask_sha256": "72d0dc2b2b9ab2f8370c67dfaf6be073ff81dc1c71de5e628ac822f2a31fa8d8"
+  }
+}

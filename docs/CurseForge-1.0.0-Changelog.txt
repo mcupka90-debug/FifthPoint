@@ -1,0 +1,28 @@
+Fifth Point 1.0.0 — Release
+Complete update from the last CurseForge file (0.10.3 Beta).
+
+VISUAL IDENTITY
+- All 37 spell glyphs redrawn in a coherent, hand-painted dark-fantasy style, with separate glow masks and contrast checks on dark and light backgrounds.
+- Seven signature aura styles: six narrow parenthesis side/top pairs plus top-only Boot Knife. Restored active Slice and Dice signature; redesigned Ghostly + Garrote and Ghostly + Ambush combined opener cues. Removed unnecessary Crusader/item cue.
+- New hooded Rogue / twin-dagger icon shared by minimap and addon editor.
+- Painted Diamond, Orb and Shank Blade combo point styles. Independently pulsing stronger violet Premeditation ready glow. Purple points represent confirmed Premeditation gains; red points represent confirmed Boot Knife gains. Ordinary points remain gold, unavailable glow grey.
+- Four painted Energy Halo designs and three thickness levels. Revised Ground Sweep has a deeper segmented arc with subtle inward radial light. Numeric energy and all existing positioning controls retained.
+
+HUD & COMBAT
+- Ghostly Strike's actual opener buff can be represented as combined Garrote or Ambush artwork; duplicate legacy opener cues avoided when selected. Existing manual readiness alerts remain optional.
+- Optional Boot Knife active top aura; real cast/buff/point correlation for confirmed red points.
+- Empty combo points hide outside combat by default except Stealth; populated points remain visible according to settings. Combo points and poison reminder hide behind major stock windows.
+- Optional finisher threshold hints based only on readable CP, energy and spell readiness. The experimental Rotation HUD introduced in private test builds has been removed; no automatic rotation or casting.
+- Independent Energy Halo: combat-only by default, optional before-combat Stealth, visible where native energy reads or native UI curves are supported.
+- Missing weapon poison reminder: optional left MH/right OH warnings only for relevant missing weapons, disappearance on application, configurable position, size, pulse and visibility.
+
+SETTINGS & PROFILES
+- Canvas: grid, adjustable circle, center axes, configurable spacing/radius/offsets, snap to Grid/Ring/Axis and quick alignment. Independent top/side artwork and ring placements; settings preserved.
+- Searchable icon/aura catalog, numeric countdown configuration/preview, reinforced Czech text rendering with Noto Sans fallback.
+- Optional Blizzard Cooldown Manager (CDM) Manual/CDM/Hybrid modes with improved initialized-provider and read-only active-layout fallback, independent cooldown row and status diagnostics.
+- Validated profile import/export text codes, optional layout import, six PvP/PvE starter presets; compatibility with legacy profiles (removed rotation groups safely ignored).
+- English, Czech and new German localizations; per-character language, immediate switching, localized search and quick-start guides.
+
+COMPATIBILITY
+- WoW Forever 1.60.1 / Interface 16001; safe handling of unavailable or restricted combat information. No direct casting, targeting, action-button modifications or automatic poison application.
+- Original player settings preserved when replacing the addon folder. Back up WTF before updating. /fifth audit reports live client information. Automated checks do not replace live-client validation.

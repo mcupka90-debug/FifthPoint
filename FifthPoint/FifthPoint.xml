@@ -1,0 +1,18 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+    <Frame name="FifthPointAuraButtonTemplate" virtual="true">
+        <Frames>
+            <StatusBar parentKey="fifthPointBar" setAllPoints="true" hidden="true" clipChildren="false">
+                <Frames>
+                    <StatusBar parentKey="durationBar" orientation="HORIZONTAL"/>
+                </Frames>
+                <Layers>
+                    <Layer level="OVERLAY">
+                        <FontString parentKey="durationText" font="NumberFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+                            <Size x="52" y="18"/>
+                        </FontString>
+                    </Layer>
+                </Layers>
+            </StatusBar>
+        </Frames>
+    </Frame>
+</Ui>

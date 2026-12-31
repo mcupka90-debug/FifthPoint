@@ -1,0 +1,1 @@
+0.12.1 Beta: all seven individually authored centered side/top aura pairs from the approved concepts. Original spell logic and settings preserved.

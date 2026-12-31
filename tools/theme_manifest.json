@@ -1,0 +1,1406 @@
+{
+  "artwork": "Exact independently authored 1.0 approved original Warlock-style Rogue glyphs and thin parenthesis/top painted auras; no Blizzard icon pixels.",
+  "identity": {
+    "glyph_ambush": {
+      "source": "art-source/approved-100/glyph_ambush.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-01.png",
+      "source_sha256": "083ccfdb85f2989e4b1a2fdac410b407f70f5bcd7c51ac66f025601db249197e",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.4733,
+        "maxAlpha": 253,
+        "sha256": "135864e845088d8c73454ad8779396e8eb172edb459a606f957b790a1e5c54ed"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.2076,
+        "maxAlpha": 174,
+        "sha256": "11ea07c64471758acc2e009624d0a93bfa6ed353744acda2a2abd76df47c667a"
+      },
+      "referenceSpellID": 11269,
+      "palette": "gold",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_backstab": {
+      "source": "art-source/approved-100/glyph_backstab.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-01.png",
+      "source_sha256": "4502aa4e23b92f72db7a51ab7a49f91d5dbbcfe372bc2bfa40aeb5486dce91b4",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.4571,
+        "maxAlpha": 255,
+        "sha256": "8ad67532275b7c533d4038361b65757e81b5def5e136984e212e75251245e5eb"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1172,
+        "maxAlpha": 174,
+        "sha256": "db8cf8156ab1eb896abe475eee925e1fe70b74bb2801e254376ad3abbac4d411"
+      },
+      "referenceSpellID": 25300,
+      "palette": "red",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_shank": {
+      "source": "art-source/approved-100/glyph_shank.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-01.png",
+      "source_sha256": "c2e735a6cae5fedff0a67ec98ffc18e1ae870afe1cb9067ba9539a0d62306b03",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.509,
+        "maxAlpha": 253,
+        "sha256": "8dc31b76e83811756c6a4244f96c380b9a244d0c734aaad6aaf4123b7073ca11"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1141,
+        "maxAlpha": 174,
+        "sha256": "e9da37c2b0e8f1dd1ff3546c775d98d627138cacab52f0756eabde5b09233c63"
+      },
+      "referenceSpellID": 1329549,
+      "palette": "violet",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_sinister_strike": {
+      "source": "art-source/approved-100/glyph_sinister_strike.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-01.png",
+      "source_sha256": "f01dc7d073afd6283856f104ff5d8c9096b408f503de03a7247d8525c8982644",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5506,
+        "maxAlpha": 253,
+        "sha256": "028b3aa14002d7683cc3e28307e70a7fdc451016cfaa7d2b212f9f4febca5859"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1205,
+        "maxAlpha": 174,
+        "sha256": "7fe3a4e53fdf3846cc12ace70bf0fb892c8f7c465ce9a558b9ce180f7ad246d4"
+      },
+      "referenceSpellID": 11294,
+      "palette": "violet",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_mutilate": {
+      "source": "art-source/approved-100/glyph_mutilate.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-01.png",
+      "source_sha256": "ecbe112271379fe32515757892e606d8868ea96e2088e9e398354a4f9abcc8ae",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5038,
+        "maxAlpha": 255,
+        "sha256": "4aae360b812961357a436a63f548c9e24ffffeb45b1b067f2d9321c9330b6849"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1192,
+        "maxAlpha": 174,
+        "sha256": "a8ab9eb9423082f9b08b687d3790a4c092df26c4374d4a4ac9f52b56db330584"
+      },
+      "referenceSpellID": 1241584,
+      "palette": "green",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_hemorrhage": {
+      "source": "art-source/approved-100/glyph_hemorrhage.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-01.png",
+      "source_sha256": "cde69f701ca3ebb0c3cf39f008d399c14e282cc60e7813485b0274656b8331cf",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.3914,
+        "maxAlpha": 254,
+        "sha256": "f19a7e31e84ca1efa22718bfe098f92538aaf5187d3098db85d73ab6339d63ea"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.0989,
+        "maxAlpha": 174,
+        "sha256": "baabbcfa2e6989df0f71cc1da90dd203d443d6708227da814a1d03b04f238471"
+      },
+      "referenceSpellID": 16511,
+      "palette": "red",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_eviscerate": {
+      "source": "art-source/approved-100/glyph_eviscerate.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-01.png",
+      "source_sha256": "ce74998affa148eecc2e50496937be5b0136b012efffa3f199ce9db72280cedf",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.6516,
+        "maxAlpha": 253,
+        "sha256": "6c58757bcb7b1ed42734d3f666baa9aa24b742d2fdc22730d3b5c317cc4d3ebe"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1514,
+        "maxAlpha": 174,
+        "sha256": "a581d937510f138a5a32e5335e23abd9216dcf1ccf728460d14b306c6fc80927"
+      },
+      "referenceSpellID": 31016,
+      "palette": "red",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_rupture": {
+      "source": "art-source/approved-100/glyph_rupture.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-01.png",
+      "source_sha256": "a4e8c4d28086cd80d4556736b6a7d01589acdb2fde02efc8bbd98eb7255d9597",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.4739,
+        "maxAlpha": 255,
+        "sha256": "f121f7e47a04ce51334240d50670792d17da5750414e284af001919676d9b65f"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1096,
+        "maxAlpha": 174,
+        "sha256": "52bd543356351660440268fa7727a290bfa1cb3ddbf3fd1009b3e34985800234"
+      },
+      "referenceSpellID": 11275,
+      "palette": "red",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_expose_armor": {
+      "source": "art-source/approved-100/glyph_expose_armor.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-01.png",
+      "source_sha256": "77224067ee37787a842752b88c2c6c36ce8260dbab0833c3cc4e80c70ce253e4",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5331,
+        "maxAlpha": 254,
+        "sha256": "37caadf5e75962f1e71a0f6c735973e22f56a6a4f03c32359ab045fed1ad79d1"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1253,
+        "maxAlpha": 174,
+        "sha256": "db68c045fb691336b7df26f47fe7a504f09c44f61564f156c09be397d0a98795"
+      },
+      "referenceSpellID": 11198,
+      "palette": "blue",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_snd": {
+      "source": "art-source/approved-100/glyph_snd.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-01.png",
+      "source_sha256": "380703d7ca1ee473f189a707e80201c5c830fdd535d623bc0ee3f92a0aafea9d",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.4079,
+        "maxAlpha": 253,
+        "sha256": "0504affd4c8d232d7133c8647b5d83f1992f01ac1c476231ccf5aa305a2de623"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.2059,
+        "maxAlpha": 174,
+        "sha256": "0f76a48316a27b60518b29f9e384aa603a2906bfe1bae1d02d4afd77f2c68c85"
+      },
+      "referenceSpellID": 6774,
+      "palette": "gold",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_ghostly": {
+      "source": "art-source/approved-100/glyph_ghostly.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-02.png",
+      "source_sha256": "187228d9eb12141dce08a422b85c13685ebb9d99192a291fde6925ca44679c5e",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5147,
+        "maxAlpha": 255,
+        "sha256": "ff148aab0ec4acda7fb1e2ad477b5e0475f7be289453910e1380a22b0409fb9d"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.137,
+        "maxAlpha": 174,
+        "sha256": "97e1e116ed472244b489f2ddfa0388963bcfd49b32eb84afe734b5bfb1fa67ad"
+      },
+      "referenceSpellID": 14278,
+      "palette": "violet",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_ghostly_ambush": {
+      "source": "art-source/approved-100/glyph_ghostly_ambush.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-02.png",
+      "source_sha256": "d27aecfd5aa557436a9b3704421865c190d588646f888625ce8402f10b116f65",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5648,
+        "maxAlpha": 255,
+        "sha256": "47f382e48c50d4971058ffd648e382706ed20a0e486ba0c9d441e9a25c65cf29"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.232,
+        "maxAlpha": 174,
+        "sha256": "f143ea0c54ecbf9c891f58fa2a8993f9fc121ffd86503e81da7cab5ff100b196"
+      },
+      "referenceSpellID": null,
+      "palette": "violet",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_ghostly_garrote": {
+      "source": "art-source/approved-100/glyph_ghostly_garrote.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-02.png",
+      "source_sha256": "52dc24efe9d93c3a21bc4068027bed1c0430296eebfa81d062325fe83be76aa1",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5293,
+        "maxAlpha": 255,
+        "sha256": "927d9b6049c1771aa404ec63e0d000bbec34589a49f7b2c3aa979d1926d5227e"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1425,
+        "maxAlpha": 174,
+        "sha256": "7af16430a87dd7c08452a994e128b0444b4354830c0da219afd6e5b8a1004e7b"
+      },
+      "referenceSpellID": null,
+      "palette": "violet",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_riposte": {
+      "source": "art-source/approved-100/glyph_riposte.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-02.png",
+      "source_sha256": "78207fbdf7f82ea7517403d9269dca4efc3bdd369efd7c645ff111c6b9ac3401",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5109,
+        "maxAlpha": 255,
+        "sha256": "9cf270ed2c08111a77b4311e82da2f5c0bd320b46d1662020c8782f43033cbe4"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1958,
+        "maxAlpha": 174,
+        "sha256": "09c188d94f15526d1d5a288beed927f8958185e75a5321f04428f3b29642e8ef"
+      },
+      "referenceSpellID": 14251,
+      "palette": "gold",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_remorseless": {
+      "source": "art-source/approved-100/glyph_remorseless.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-02.png",
+      "source_sha256": "c1f28577c5236764e2086445deb2280b3f19578b080cfd2dcdfe3dc638043d4a",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5942,
+        "maxAlpha": 255,
+        "sha256": "d0833154d00ce313deb029069ad9ce55af1cad2947e9a27b9533dc99b1829e95"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1526,
+        "maxAlpha": 174,
+        "sha256": "71dbd56f840083525a6574285e011349ebddb34180b60da33169512eed0514c2"
+      },
+      "referenceSpellID": 14143,
+      "palette": "green",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_cold": {
+      "source": "art-source/approved-100/glyph_cold.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-02.png",
+      "source_sha256": "dd05a6f262fd5f9363b96fa6a78d21662753ea494d8e2f8e85f36701806d68ed",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.456,
+        "maxAlpha": 255,
+        "sha256": "a486017e1563a16cbddee2414cd6ca051b31c003239a3b18a87ace44442cf78b"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1527,
+        "maxAlpha": 174,
+        "sha256": "9b653adf048f03192a395d73a5ca5ac35cf75b14013420485eda72f2fbe10a68"
+      },
+      "referenceSpellID": 14177,
+      "palette": "teal",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_deathmark": {
+      "source": "art-source/approved-100/glyph_deathmark.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-02.png",
+      "source_sha256": "7db18f50f40b1fa380bd37de1744ad5fb004a021374ac7fa9d551a52edb8e681",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5406,
+        "maxAlpha": 255,
+        "sha256": "989525ca0b3cce72ecd544389e36a547b0cb41674f6bd06020dc14a223ec9374"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.2001,
+        "maxAlpha": 174,
+        "sha256": "ec3e3e2ebfc06a52fe0e73d2e326c2fe49d069ed59397e148e54bf1c88a7b606"
+      },
+      "referenceSpellID": 1325758,
+      "palette": "red",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_flurry": {
+      "source": "art-source/approved-100/glyph_flurry.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-02.png",
+      "source_sha256": "74e92b109d633f53b169b89ee5a075b03d1ee473c6a5c4e3f050987d0649eda9",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5394,
+        "maxAlpha": 255,
+        "sha256": "62e70e38b7802fc2f8b0d5add5ca7248849f4c50e7ea0e11db810ed03ce4e925"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.2561,
+        "maxAlpha": 174,
+        "sha256": "450b10a14bbb9b0bcd220c4bfde4ab4c8154e2ccf774af860c9c250c791675ad"
+      },
+      "referenceSpellID": 13877,
+      "palette": "gold",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_rush": {
+      "source": "art-source/approved-100/glyph_rush.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-02.png",
+      "source_sha256": "8f07a43acabaa472d8b74606c3c8d01fc8d7ede22d732058e1b484053f16f232",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5327,
+        "maxAlpha": 255,
+        "sha256": "bc419ed204af3ae86368595247a11d545d1e47bab22a0d6856efcd0c3df8af63"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.2233,
+        "maxAlpha": 174,
+        "sha256": "abfca5a541d6a216d98a6398b61fab8b8f656ac97f5534b07f9566f3b706b4d1"
+      },
+      "referenceSpellID": 13750,
+      "palette": "gold",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_blind": {
+      "source": "art-source/approved-100/glyph_blind.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-03.png",
+      "source_sha256": "f64c712fe09fb5b6e50ab70b362504b767179dfef833c4ed570381fa388b69d4",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5354,
+        "maxAlpha": 255,
+        "sha256": "e7b78e80b86be818a82fe3720095e7462b797de0c6dd5ed4d06d2fc82f0f7ddb"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1346,
+        "maxAlpha": 174,
+        "sha256": "8ff4269c4e0c0442bccb2d54d009737cc238c3f436c964e35deaf9861982efaa"
+      },
+      "referenceSpellID": 2094,
+      "palette": "dust",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_cheap_shot": {
+      "source": "art-source/approved-100/glyph_cheap_shot.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-03.png",
+      "source_sha256": "8f06f1dce05d5270ecae48338188ba578b0fc12ec3508ce83e79b017226608e8",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5364,
+        "maxAlpha": 255,
+        "sha256": "f8bf9c2ec8d57012453788c7e1ea21781def1dcebc95e70316e811ad4a0c2e94"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1415,
+        "maxAlpha": 174,
+        "sha256": "c37cf318f45abba72cbf3bc446a88e3d1efbd8c437ba9a440aa0fe2604aaa469"
+      },
+      "referenceSpellID": 1833,
+      "palette": "blue",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_gouge": {
+      "source": "art-source/approved-100/glyph_gouge.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-03.png",
+      "source_sha256": "9649050aa9c3ab234e0566cac84d0648ee26335b7e647076ddf5ffbd26331df9",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.4856,
+        "maxAlpha": 255,
+        "sha256": "853302364b936f8ada3788aab60b0063ed6b3e6f55e6e7755dbe7690390645d7"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1508,
+        "maxAlpha": 174,
+        "sha256": "0b83f088eb4369c5852f1d6e491fa221bc2d212a37bf3cbc7fdf431a91279889"
+      },
+      "referenceSpellID": 11286,
+      "palette": "red",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_kidney_shot": {
+      "source": "art-source/approved-100/glyph_kidney_shot.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-03.png",
+      "source_sha256": "e808af60f7d85cbed5da4a8f3bee9e8496c91687606ff856ccc385b982363489",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.4704,
+        "maxAlpha": 255,
+        "sha256": "086d836c56dc4025677a1b2ec8ea7138d832e4d36261deba320070b78e15abab"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1895,
+        "maxAlpha": 174,
+        "sha256": "e38c51099d23383a56131d353e11f40f61089173cbd01e8126c0876acb4b47a8"
+      },
+      "referenceSpellID": 8643,
+      "palette": "red",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_kick": {
+      "source": "art-source/approved-100/glyph_kick.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-03.png",
+      "source_sha256": "bbecfce7297073647adf334a15c00af4349704f46f699f6b8573b4890059c433",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5896,
+        "maxAlpha": 255,
+        "sha256": "285849e1016ca433d7f714eb61278f8f5ce8248113537c6224b98d4e087b9c97"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1129,
+        "maxAlpha": 174,
+        "sha256": "9eec5c70ba11758c716f7f7fc98a78361dfec4056db8084ecb8ffc57e0114609"
+      },
+      "referenceSpellID": 1769,
+      "palette": "olive",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_sap": {
+      "source": "art-source/approved-100/glyph_sap.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-03.png",
+      "source_sha256": "5b7940514311a44e4c5e4c7496eb5c057ef36fe7e286c7113fdd41d9e1c5389c",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.4816,
+        "maxAlpha": 255,
+        "sha256": "4af6699c5d16594f86113e857c70b68164c50048fd62433c5c5614f0b209bc85"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.0898,
+        "maxAlpha": 174,
+        "sha256": "8e6b8cbd4742ec9c58a304e83291bca74300ef76686e001acae2762830242148"
+      },
+      "referenceSpellID": 11297,
+      "palette": "violet",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_distract": {
+      "source": "art-source/approved-100/glyph_distract.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-03.png",
+      "source_sha256": "352650f91283bc9de0c76251be7335f1d08c99cdc0eaf888427f5072990bc19b",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5506,
+        "maxAlpha": 255,
+        "sha256": "f83920c35663bb489b80e706477587433880e331a92141a8dea72ee255b45316"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1002,
+        "maxAlpha": 174,
+        "sha256": "27b65b72daee8d146a4a20af73635139116b7bbb35bf15bdeea4a46a7ac07036"
+      },
+      "referenceSpellID": 1725,
+      "palette": "violet",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_feint": {
+      "source": "art-source/approved-100/glyph_feint.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-03.png",
+      "source_sha256": "39f22ebf2ebc871f478c9bbac05f122144a54e1162966f95ba9f15ca2fed6288",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.4717,
+        "maxAlpha": 255,
+        "sha256": "29e6947794cf839a24d04aa23a9d9b4844171fa1a29976d066f686928329aa32"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1179,
+        "maxAlpha": 174,
+        "sha256": "20117f4f9bbe46b35371a44d7e60d46bb62bdf3bdbe785211ab6413b6a8e6989"
+      },
+      "referenceSpellID": 25302,
+      "palette": "blue",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_evasion": {
+      "source": "art-source/approved-100/glyph_evasion.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-03.png",
+      "source_sha256": "1cc3cc9214b2ed93d666773a202e290232ac8d945eebf4f90d8d121f62045594",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5147,
+        "maxAlpha": 255,
+        "sha256": "662495e08a65a35131c8ea4270b4d6b752053c5dabc136dd2709e089a0307396"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1279,
+        "maxAlpha": 174,
+        "sha256": "a61070e993fe803947300fe0b5430a2f0daee7798811b3d11c5eb68a09556f4c"
+      },
+      "referenceSpellID": 5277,
+      "palette": "violet",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_stealth": {
+      "source": "art-source/approved-100/glyph_stealth.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-04.png",
+      "source_sha256": "56253b4ef245ca90737b723be5ac161e90efe5d5f61fb4e5b683d2b591305e5f",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5503,
+        "maxAlpha": 255,
+        "sha256": "676a4e0a2f3223c10909c86c2e1c87f6bc3754ba8809cb05c0d33a121c62fe9b"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.0856,
+        "maxAlpha": 174,
+        "sha256": "e340309bfec74d0a7022dcbaf84d37b1cf87e64df1e0306c1a3a742f4a8e74bb"
+      },
+      "referenceSpellID": 1787,
+      "palette": "green",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_vanish": {
+      "source": "art-source/approved-100/glyph_vanish.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-04.png",
+      "source_sha256": "f8899b4aefafdd05bb9c935cc6b30a8288068bb3f1ade53b5adb2122c38690c8",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5124,
+        "maxAlpha": 255,
+        "sha256": "b3f3bd0087c66046c1125f482aba738452abe22ab393edae801f65527dace157"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.0959,
+        "maxAlpha": 174,
+        "sha256": "6cb4ec62a004e53bd9012f8a9606cbab5f74b809dfb3e17e1d7bf86b88696efc"
+      },
+      "referenceSpellID": 1857,
+      "palette": "slate",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_sprint": {
+      "source": "art-source/approved-100/glyph_sprint.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-04.png",
+      "source_sha256": "3cc3af536e17586babd71e3e5899b79abd9e580ebc4327c5d55e4692df9dfd03",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.458,
+        "maxAlpha": 255,
+        "sha256": "aaaa18ff0b4d6da2a66fd15626bf271af2932039e4b28b57c13e945e9905e9a6"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1639,
+        "maxAlpha": 174,
+        "sha256": "8ef23259b5c88532771159250677c5e150f1499d8140663bc6c3917404c68cde"
+      },
+      "referenceSpellID": 11305,
+      "palette": "gold",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_premeditation": {
+      "source": "art-source/approved-100/glyph_premeditation.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-04.png",
+      "source_sha256": "bc85893f34bb680ee866588a0a35a0b04abefe673e4624bcc39e0383544171a1",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.599,
+        "maxAlpha": 255,
+        "sha256": "9c0d9ddb899dea8481850a7cd09f90c9c72713132b8b02f502646d875845f112"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.072,
+        "maxAlpha": 174,
+        "sha256": "1db91a4cb091f4f432f61e31834296a41a40c06708d53de69eb19b182ab4cb63"
+      },
+      "referenceSpellID": 14183,
+      "palette": "violet",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_prep": {
+      "source": "art-source/approved-100/glyph_prep.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-04.png",
+      "source_sha256": "784222f42551b35c5457938f57a18d99944238f836290a62ab93c08d8d3af7c8",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5542,
+        "maxAlpha": 255,
+        "sha256": "37dd5491c464003073d13acb376a12647c8515aad122014e02f3dcb60b8b16b2"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.1238,
+        "maxAlpha": 174,
+        "sha256": "978f92c447f487b4e03f69c31ba34df3e77a5905a13469b7f0e04d0f5507311c"
+      },
+      "referenceSpellID": 14185,
+      "palette": "violet",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_poised": {
+      "source": "art-source/approved-100/glyph_poised.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-04.png",
+      "source_sha256": "c61053dce06201d6c72f4aa9f64a4bb1c2313568e3617d7c3e2b6d07fcb3c7c2",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.5462,
+        "maxAlpha": 255,
+        "sha256": "4fc055834a121fc4186d9bb8dd084b25e337dcdd50d00084d7aa19147fb63ddc"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.142,
+        "maxAlpha": 174,
+        "sha256": "fd0768cf98bfafa87309bacf34f938174da953c3a55a375dc95112e2eadb8154"
+      },
+      "referenceSpellID": 1328826,
+      "palette": "blue",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_boot_knife": {
+      "source": "art-source/approved-100/glyph_boot_knife.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-04.png",
+      "source_sha256": "f9a8082c84c12e3317f7087cb8a80063ca8909d67b931db424e35ec7ba16ccd3",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.3841,
+        "maxAlpha": 255,
+        "sha256": "e0a343b47ec1c3c8af6eb4c39847dd8c3b7f65729d48c4eb2d626f268d4316e0"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.0955,
+        "maxAlpha": 174,
+        "sha256": "15aabff386f3d6ada5805404b91fb8512202429f20c4871cd716faebe8686f0d"
+      },
+      "referenceSpellID": 1329285,
+      "palette": "violet",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_venom": {
+      "source": "art-source/approved-100/glyph_venom.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-04.png",
+      "source_sha256": "a9edba2110938d9e8bfdaa0443232bece0faa64d97a1f9b6999d14073025fadf",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.4351,
+        "maxAlpha": 255,
+        "sha256": "1f9b50158183215688f9a332b6c49cd02daa8643e813c356392ecb551ed169cb"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.121,
+        "maxAlpha": 174,
+        "sha256": "2e9be433a2dbb0185c45f39d624adc76b5f22859db4ad8cc9d51806cd1b89a22"
+      },
+      "referenceSpellID": 1310703,
+      "palette": "green",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "glyph_garrote": {
+      "source": "art-source/approved-100/glyph_garrote.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-04.png",
+      "source_sha256": "7a149e94a6643598894161d369a3bcbb3812dfff155662d8414131afc70fec32",
+      "base": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.2019,
+        "maxAlpha": 255,
+        "sha256": "47da982833bcaefe90ec2b33eaacd6b5b6fb92b7f62b16d4069e4911ec585169"
+      },
+      "glow": {
+        "size": [
+          128,
+          128
+        ],
+        "alphaCoverage": 0.0438,
+        "maxAlpha": 174,
+        "sha256": "c28876c7d716f3c4fde42de911890689e14f10a520bf77f7b81f59daae960eba"
+      },
+      "referenceSpellID": 11290,
+      "palette": "red",
+      "transform": "true-alpha source, centered uniform scale, original RGB; registered half-size localized glow"
+    },
+    "signature_ghostly_side": {
+      "source": "art-source/approved-100/signature_ghostly_side.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+      "board_crop": [
+        60,
+        9,
+        240,
+        548
+      ],
+      "source_sha256": "2566efffadf291da71755febaf651292bcd01406dc92d5b9710b91e9f9b63be2",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1222,
+        "maxAlpha": 255,
+        "sha256": "16e9f4efa35f307f291f14e0e0250456850767855453530e128384c073eacf4d"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0188,
+        "maxAlpha": 165,
+        "sha256": "247a5359a1bf108514be63f328fb65e3ee4a6c9a53de63772950e33b4ffd40fe"
+      }
+    },
+    "signature_ghostly_top": {
+      "source": "art-source/approved-100/signature_ghostly_top.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+      "board_crop": [
+        265,
+        131,
+        622,
+        252
+      ],
+      "source_sha256": "8d39ee3752d0ad12e29311998104a61685599e6cd63a48718a77918f12d9469f",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1326,
+        "maxAlpha": 255,
+        "sha256": "fb5e8d8b11c9da1ee0bdbb07ee3113868bdfa5d8fc2cd16652c5d09d9f0f4528"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0184,
+        "maxAlpha": 164,
+        "sha256": "4affeb415691c5ee696b480a742dcf6a8e966ef5b9177e6e341c4f4d5698de81"
+      }
+    },
+    "signature_riposte_side": {
+      "source": "art-source/approved-100/signature_riposte_side.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+      "board_crop": [
+        752,
+        9,
+        935,
+        548
+      ],
+      "source_sha256": "78a2c6c8d179e2f770bda7517b5fad2e364c3dd95be65bce2cff4809c350bcca",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1195,
+        "maxAlpha": 255,
+        "sha256": "8d6dde84c687b8791401cae8e40d78cf4e90f2bcc0f9b4708be559a6cc057aed"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0232,
+        "maxAlpha": 155,
+        "sha256": "fff1db54421376a882173b37fb2bc961f8dd124cfd48902602926155f6db8e56"
+      }
+    },
+    "signature_riposte_top": {
+      "source": "art-source/approved-100/signature_riposte_top.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+      "board_crop": [
+        950,
+        137,
+        1305,
+        251
+      ],
+      "source_sha256": "3908f2ccafa948fd5d920c62e257174eb6fed01475e3951a15c0de76513e8c75",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1126,
+        "maxAlpha": 255,
+        "sha256": "9a7b6d18359832a52dbef9882861e08f74a2631fd334ebea575c600ff9759137"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0175,
+        "maxAlpha": 174,
+        "sha256": "6a0d29727128823fa18e84e2e4d309437dcc23d6e54561f833f35f1e2bba68d1"
+      }
+    },
+    "signature_ghostly_ambush_side": {
+      "source": "art-source/approved-100/signature_ghostly_ambush_side.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+      "board_crop": [
+        56,
+        560,
+        239,
+        1110
+      ],
+      "source_sha256": "bc6fc66a5bf5f2274ca01b504a4b1f62d395686472f585e475c17162e2406cb6",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1413,
+        "maxAlpha": 255,
+        "sha256": "c81d661a419d30e2998a33d3f0f0a41b7a333ceca8897dfc8de7b7dfd2644b54"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.015,
+        "maxAlpha": 127,
+        "sha256": "c9a6f6592e0b1e9e167f7f111997554d37d16c29ac64559c6fcc0cc24fe5fcd3"
+      }
+    },
+    "signature_ghostly_ambush_top": {
+      "source": "art-source/approved-100/signature_ghostly_ambush_top.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+      "board_crop": [
+        258,
+        665,
+        635,
+        803
+      ],
+      "source_sha256": "2772c5f1ac41fb6d579e8787c901b9c86a355cda748bacbd6e2211a41af5c511",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1353,
+        "maxAlpha": 255,
+        "sha256": "a438064a8be3577bb7355593c9a645a20dba509b26dbf4508f12b0274368e7f2"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0107,
+        "maxAlpha": 121,
+        "sha256": "a0d77e86aa74d09285ff0f16bffebfd274753dc0a80f30cbea52b321f71df080"
+      }
+    },
+    "signature_ghostly_garrote_side": {
+      "source": "art-source/approved-100/signature_ghostly_garrote_side.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+      "board_crop": [
+        750,
+        557,
+        935,
+        1110
+      ],
+      "source_sha256": "e761149fc4fcfe3857848400efa4a600219d9c5becf632b6b9fc7e8066f4b704",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1119,
+        "maxAlpha": 255,
+        "sha256": "b47900fa632bb9a0cb1daf9cd31d9773782caaa1a41781d4f20a335a5f8ae837"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0067,
+        "maxAlpha": 127,
+        "sha256": "155e182821670c2d69274f0abe71a588e6bb5dacdeb1e5b7e1211ad1c0d566a4"
+      }
+    },
+    "signature_ghostly_garrote_top": {
+      "source": "art-source/approved-100/signature_ghostly_garrote_top.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-01.png",
+      "board_crop": [
+        950,
+        680,
+        1310,
+        800
+      ],
+      "source_sha256": "3584d37dbbb025409e6eb1535e544e6e9c67c0026307788e2f6ba5837c3c01e9",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1149,
+        "maxAlpha": 255,
+        "sha256": "a6647bde7755b8eb7e5dd57fb6699eb98dbf9e79b399ea1a6672b3977a395531"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0007,
+        "maxAlpha": 38,
+        "sha256": "72d0dc2b2b9ab2f8370c67dfaf6be073ff81dc1c71de5e628ac822f2a31fa8d8"
+      }
+    },
+    "signature_remorseless_side": {
+      "source": "art-source/approved-100/signature_remorseless_side.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-02.png",
+      "board_crop": [
+        166,
+        8,
+        368,
+        510
+      ],
+      "source_sha256": "a7f3f631ad5f228ff7f902c2ee91780bbe37a21a7a4699680f46719bd66fa5a9",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1221,
+        "maxAlpha": 255,
+        "sha256": "509f262b0e34c76d53f76208d164e530edc728b9b86eee2206856421ff37e4e7"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0265,
+        "maxAlpha": 169,
+        "sha256": "836515c30ca36665463756dd6efb97c4a39dff7e16652c67b2be7c000e2a8e4e"
+      }
+    },
+    "signature_remorseless_top": {
+      "source": "art-source/approved-100/signature_remorseless_top.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-02.png",
+      "board_crop": [
+        493,
+        108,
+        985,
+        251
+      ],
+      "source_sha256": "02e7ff33ccb8b0a114aa2bcfed5811260451f4fe2af962682f820ffc1c859bd9",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1175,
+        "maxAlpha": 255,
+        "sha256": "9ef5a73d30ecb2cba8a85d5f84dd7a144952023e0ce4814a3a583ef9c0162b5d"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0265,
+        "maxAlpha": 160,
+        "sha256": "00ed83f353bdfc3a9955c0090ec8c0aa55c42512109a76e108b8ca2391926e27"
+      }
+    },
+    "signature_snd_side": {
+      "source": "art-source/approved-100/signature_snd_side.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-02.png",
+      "board_crop": [
+        142,
+        510,
+        363,
+        1113
+      ],
+      "source_sha256": "c52a686827ace323375382688812b672708f129461bd10b76d7b9b29f99321cf",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1202,
+        "maxAlpha": 255,
+        "sha256": "9ba2bb97e513c589019038a1b43b121e9203d2b63f579abadab442f3aba0fe81"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0207,
+        "maxAlpha": 171,
+        "sha256": "111f8496c3c7ca13dae8e1383e91021716cbd72a5b4c45a8ab11c9590936f87e"
+      }
+    },
+    "signature_snd_top": {
+      "source": "art-source/approved-100/signature_snd_top.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-02.png",
+      "board_crop": [
+        492,
+        557,
+        980,
+        686
+      ],
+      "source_sha256": "8121d419e3b70c1ee081db3d3f17575f7d22bf3f9ac62f468b69968dc869b0b1",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1155,
+        "maxAlpha": 255,
+        "sha256": "c84534099aeb878481da22c4c643eed4893e78a43593f165c7bf43655d041339"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0173,
+        "maxAlpha": 170,
+        "sha256": "6e79ba033e5ab31c9bd8229e6d262f4c25985b14c2eb7ad7548a7352bcf794e1"
+      }
+    },
+    "signature_boot_knife_top": {
+      "source": "art-source/approved-100/signature_boot_knife_top.png",
+      "approved_board": "FifthPoint-Rogue-Warlock-Style-Auras-02.png",
+      "board_crop": [
+        493,
+        837,
+        980,
+        962
+      ],
+      "source_sha256": "d46fe1e398beb97f2b5f24a945e3526d651c538d7e1006c2b29d043cd9eaa897",
+      "base": {
+        "size": [
+          512,
+          512
+        ],
+        "alphaCoverage": 0.1071,
+        "maxAlpha": 255,
+        "sha256": "384c0f34f7a465e9d5f744f60d87413b4f85478b631645f87c93dc1ecfa26ee1"
+      },
+      "glow": {
+        "size": [
+          256,
+          256
+        ],
+        "alphaCoverage": 0.0097,
+        "maxAlpha": 172,
+        "sha256": "d8acb646b32363ad3686d0c6c3b9316a51893a3e6b8046ed01d3475f1bd884a1"
+      }
+    }
+  },
+  "identitySources": "tools/identity_sources.json",
+  "signatureSources": "tools/signature_metadata.json",
+  "artSourceDirectory": "art-source",
+  "rebuild": "tools/build_style100.py",
+  "unifiedResource": {
+    "textures/resource/combo_off.tga": "2f7108e44bb5ab5b8969d98c4165e657fae3ddaaa6b4262c3ac3e3c6a60022c0",
+    "textures/resource/combo_on.tga": "0d0937a81f4e7563b7c329d7e724760f3193b581308e979189ea0c9fd46bb91b",
+    "textures/resource/combo_on_glow.tga": "8952d5ef028ee1dba3c850917f7d3951b7bc9062d08ec4100d05f79fc5cea3ce",
+    "textures/resource/combo_orb_off.tga": "2ab56134653885262864d0b7183269704a5c8054a9722578e3eed22060cb5355",
+    "textures/resource/combo_orb_on.tga": "3a982da3840e2a9aac816d359a56767b98a4336c3da2996c64e22087bb1a011f",
+    "textures/resource/combo_orb_on_glow.tga": "3c37a3ae34b6fe8dc1f7d66c0078c48eb73e5afdca9d81fe6d0752a501091dcc",
+    "textures/resource/combo_orb_premed.tga": "3a0ff7bb5333ef14f2c0988e2d675f5020251e156186a383ebce4881e19baa67",
+    "textures/resource/combo_orb_premed_halo.tga": "24daab20c11f096827792ca0a64741c2e956f4e0146a660160a39ca260e0f014",
+    "textures/resource/combo_orb_purple.tga": "3cfc120dbc5c7e7f991da71e17dae2c0f71eadc8557d0e5fabf5c1372c9ceb5f",
+    "textures/resource/combo_orb_red.tga": "efd715ff0c8db04ae9323031ea242941111cce70bce246c74bc5c698d5f39c2e",
+    "textures/resource/combo_premed.tga": "78c5be881fa33be3cc7e88d6a8ca56d4e68ebd08686bebff2be8fc75158b1b73",
+    "textures/resource/combo_premed_halo.tga": "5c861dc3d78e89ada465f7e833c19c0d56bf0b1e0cb769d38129a8375b561fd3",
+    "textures/resource/combo_purple.tga": "e03e907b584ee522809559b0bc1259238e3af1363da6abd05769d6f293934b2c",
+    "textures/resource/combo_red.tga": "04dc52ef96bcd32124d29432f2307324bbe405bff610e033e73a80487998f0d5",
+    "textures/resource/combo_shank_off.tga": "d2fe0c1ca215ea62549f830bb2e3b6ce0994fc8d9fbeb189f73a1de0a220208b",
+    "textures/resource/combo_shank_on.tga": "715f3986d26bbbff4719c329b8727aa9801dfb7ba7dd0434f1f4a12c9bc60698",
+    "textures/resource/combo_shank_on_glow.tga": "eb1465c2b8db2124519c17308e0bc4100b45e24f917c3030a9866ffd4f876622",
+    "textures/resource/combo_shank_premed.tga": "35d6c1c72b3de4b231f0467dc881ae51908754ab3b6a17220de28ba428e1acf4",
+    "textures/resource/combo_shank_premed_halo.tga": "e0f87e131b9b3674522e498c99fda5d3dd771dfa302e832d5f0c9ebf6b5c8392",
+    "textures/resource/combo_shank_purple.tga": "bc342495cd0326e228bcb5c44982c6a273092352ee7e16141a09f0f64bd53aa7",
+    "textures/resource/combo_shank_red.tga": "ab4b852f2a742770fe17609b3002e9511224938d67986d194122d49d31c352a7"
+  },
+  "energyHalo": {
+    "textures/halo/halo_blade_bold_base.tga": "7d793c7bb974e39a4b67e9d5fb8bf27a36960c70a828fd162007d060d0f26c16",
+    "textures/halo/halo_blade_bold_native.tga": "a80e518b3547daf2fd5f0143aff79a37c68071f25101818e8600aa8e91d04bf1",
+    "textures/halo/halo_blade_regular_base.tga": "aca5f9c80f2413070d7225f50fe27348a51490a474e5afcfc0ffd05c88c2a00c",
+    "textures/halo/halo_blade_regular_native.tga": "d71bf205b66a18c66e92004962a4f15d1e2e96182e22f4357cf02140cede64f1",
+    "textures/halo/halo_blade_thin_base.tga": "adf8faad6441806320fa7b5dc1790e1b872c68da4259c7b664f68e4d3f9c1a0e",
+    "textures/halo/halo_blade_thin_native.tga": "3ec126ff6edf48c0f439adb19ca99a8031c6810da5b3b47b0c1061ee20070ab1",
+    "textures/halo/halo_double_bold_base.tga": "78148a8633401df7ff4aa58fa4b3a9a2cfa8e434d7ce18d00f065404b9378441",
+    "textures/halo/halo_double_bold_native.tga": "5a48d5a72c6c1bf601df17f244df367236d8bd125b5c7353b16da24a105818b0",
+    "textures/halo/halo_double_regular_base.tga": "3eea0fc9b56a75ef7494608d8d6e3db0929af7690dbdfde96767f4df5094df2e",
+    "textures/halo/halo_double_regular_native.tga": "81fcb4f18f2e427add5a47b812131250cba737ab6178cc8ca25d0e40f35026d9",
+    "textures/halo/halo_double_thin_base.tga": "2085158bdec42f7ae714bc22a9744c59e49469a890b7dac45add87fb866e27b9",
+    "textures/halo/halo_double_thin_native.tga": "a2b8a96efd6b9c409e81880ad6acbb6a3b339a014c8a5efa9f92e94525d8b274",
+    "textures/halo/halo_ground_bold_base.tga": "1057ccf55931bfdb1f8bfe2b5d5d6ad7c4cc73132c60ad3d0606de2386baeb23",
+    "textures/halo/halo_ground_bold_native.tga": "4e7c27fd1e220cb94ea4a27ea1b0c352b68e51bde6302456f28e178dca8c0f31",
+    "textures/halo/halo_ground_regular_base.tga": "d436fc67f303e28f11e9d875a9d0f31a2a1260dd060a37e743a8e23e0cbd9e7f",
+    "textures/halo/halo_ground_regular_native.tga": "6084cdf7f04499b35bc9a333cbcea92aaa84ad5ddc8a401294d503d7742c5683",
+    "textures/halo/halo_ground_thin_base.tga": "42418840f527d2c321aa966850f53d2b4cb934983cd7c3ff2a1391e27cf37e8d",
+    "textures/halo/halo_ground_thin_native.tga": "0386fc3fae11ab5b22fcad81edae275ba0622745ec54b274ea9fc60d0f331b93",
+    "textures/halo/halo_low_bold_base.tga": "c96517b3fe481cb4d3e8f0dcba5113ada5717028e328b1ecbbc8fecd992d5816",
+    "textures/halo/halo_low_bold_native.tga": "4cd242e353987286aeeb0e75cb903a60dc02ac77bd92f369bad764d2aeb81cfe",
+    "textures/halo/halo_low_regular_base.tga": "3e2b2fa1a18b520da7d87e56bb63641c74eb3d05a49d4c871d1c5cc1cb193f93",
+    "textures/halo/halo_low_regular_native.tga": "8a912f0a20a0d44c401532c9f7b9efdfebf0b4f1fa1c0530f6c23c1099e99f8a",
+    "textures/halo/halo_low_thin_base.tga": "dac0230105a68e86ff821e32791a88f6035d28f6c3b067e90970332ea7a0d4be",
+    "textures/halo/halo_low_thin_native.tga": "889b4b01d04abac0931f69bc7698dc392f9482c61c589d76bbac7555a6cf3b05"
+  },
+  "branding": {
+    "textures/FifthPoint.tga": "d279d46732719bbdecd8166169028ef0c2f984afa90d327b22b24e2a11ff9774"
+  },
+  "rebuildRecipes": {
+    "identity": "python tools/build_style100.py",
+    "comboPoints": "python tools/build_combo_painterly.py",
+    "energyHalo": "python tools/build_energy_halo_styles.py",
+    "logo": "python tools/build_brand100.py"
+  }
+}

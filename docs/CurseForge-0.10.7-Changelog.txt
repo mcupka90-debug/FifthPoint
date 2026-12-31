@@ -1,0 +1,5 @@
+Fifth Point 0.10.7 Beta
+- Czech and English language selection with no reload required.
+- Localized editor, auras, artwork and search, Canvas, resource HUD, timers and menus.
+- Czech quick-start guide included, per-character settings retained.
+- Ghostly fused artwork and previous beta improvements retained.

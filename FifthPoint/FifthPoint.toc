@@ -1,0 +1,29 @@
+## Interface: 16001
+## Title: Fifth Point |cffffc0601.0.0|r
+## Notes: Rogue spell alerts for WoW Forever. Click the minimap icon or type /fifth to edit your auras.
+## Category: Combat Improvement
+## Author: Fifth Point
+## Version: 1.0.0
+## SavedVariablesPerCharacter: FifthPointDB, FifthPointPrefs
+## IconTexture: Interface\AddOns\FifthPoint\textures\FifthPoint
+## OptionalDeps: Blizzard_AuraContainer
+
+# Based on MIT-licensed SpellActivationOverlay code; new FifthPoint artwork and notification sound.
+# World of Warcraft is a trademark of Blizzard Entertainment, Inc.
+
+Boot.lua
+textures\texname.lua
+Catalog.lua
+Locale.lua
+Locale-deDE.lua
+FifthPoint.xml
+Procs.lua
+Views.lua
+Combo.lua
+EnergyHalo.lua
+Glows.lua
+CDM.lua
+Poison.lua
+Profiles.lua
+Controls.lua
+Signals.lua

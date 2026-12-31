@@ -1,0 +1,6 @@
+Fifth Point 0.11.0 Beta
+Selectable original Diamond, Orb and Shank Blade combo sprites; identical Premeditation and orientation behavior.
+Optional read-only Blizzard CDM cooldown row with Manual, CDM and Hybrid modes.
+Profile sharing and manual PvE/PvP starter presets for Rogue specializations.
+New English/Czech settings. No new Energy Bar or poison reminder.
+Live testing on Forever 1.60.1 required.

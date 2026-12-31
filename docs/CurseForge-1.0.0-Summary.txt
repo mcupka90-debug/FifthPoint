@@ -1,0 +1,1 @@
+A hand-painted, customizable Rogue combat HUD for WoW Forever: proc auras, spell glyphs, combo points, energy arcs, poison reminders and precise HUD placement. No combat automation.

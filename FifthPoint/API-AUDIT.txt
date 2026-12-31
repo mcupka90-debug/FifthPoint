@@ -1,0 +1,438 @@
+FIFTHPOINT    1.0.0    API REVIEW
+
+Target: WoW Forever 1.60.1, interface 16001. Reference builds 71542 and user-reported 71619.
+The fourth result of GetBuildInfo is the interface version. The second
+result is the executable build. Both are printed by /fifth audit.
+Build 71542 was observed without C_RestrictedActions.InCombatLockdown.
+Use the global InCombatLockdown when present. Only if both functions
+are absent, use UnitAffectingCombat and combat events for UI deferral.
+An unknown combat state defers settings changes.
+Packaging checks known symbols and runs simulated tests. Verify the
+selected combat API and actual alerts in the game with /fifth audit.
+
+The module names below are pages under https://wowaddons.gg/forever-api/
+[1] https://github.com/ericosg/wow-forever-addons/blob/main/kb/research/modern-api-patterns.md
+[2] https://github.com/matejkadlec/forever-addons/blob/master/docs/forever-api-notes.md
+[3] SpellActivationOverlay 3.2.5, components/auracontainer.lua and sound.lua.
+    https://github.com/ericosg/wow-forever-addons/blob/main/kb/research/secret-values-and-restrictions.md
+
+[4] https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_UnitFrame/Camelot/TargetBoundComboPointBar.lua
+[5] https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleFontStringAPIDocumentation.lua
+
+The manifest is first in the archive and is not included in its own load list.
+The XML file defines only a virtual template. It has no global callbacks.
+ADDON_LOADED is filtered by folder name before either saved table is read.
+The profile schema is checked before migration. Settings are per character.
+The only public hooks are the two slash aliases, SlashCmdList.FIFTHPOINT
+and an optional, collision-checked FifthPointControls for Escape dismissal.
+The game also registers the XML template and two per-character tables.
+No direct calls to movement, targeting, looting, casting or action placement.
+Only addon-owned windows use StartMoving and StopMovingOrSizing.
+Highlights use screen coordinates and never write to the source buttons.
+No item or map data requests. Nil and restricted spell values are checked.
+Missing native slots fall back to readable player buffs. Triggered spell
+IDs, action slots, cooldowns and expiration times can be restricted.
+
+API FUNCTIONS
+C_ActionBar.GetSpell                              C_ActionBar
+C_AddOns.LoadAddOn                                C_AddOns
+C_EventUtils.IsEventValid                         C_EventUtils
+C_RestrictedActions.InCombatLockdown              Optional fallback only
+C_Spell.GetSpellCooldown                          C_Spell
+C_Spell.GetSpellPowerCost                         C_Spell (optional, readable finisher energy cost)
+C_Spell.IsSpellInRange                            C_Spell (optional, readable finisher range)
+C_Spell.IsSpellUsable                             C_Spell
+C_SpellBook.IsSpellKnownOrInSpellBook             C_SpellBook
+C_StringUtil.CreateNumericRuleFormatter           C_StringUtil
+C_Timer.After                                     C_Timer
+C_UnitAuras.AddAuraSound                          C_UnitAuras
+C_UnitAuras.GetAuraDataByIndex                    C_UnitAuras
+C_UnitAuras.RemoveAuraSound                       C_UnitAuras
+CreateFrame                                       FrameXML factory [1]
+GetBuildInfo                                      Build
+GetCursorPosition                                 Optional global, minimap drag
+GetTime                                           SystemTime
+InCombatLockdown                                  Global function [1]
+IsStealthed                                       Optional client state, guarded; native aura fallback
+PlaySoundFile                                     optional global, pcall [3]
+Settings.RegisterAddOnCategory                    Settings [2]
+Settings.RegisterCanvasLayoutCategory             Settings [2]
+UnitAffectingCombat                               Unit
+UnitCanAttack                                     Unit
+UnitClass                                         Unit
+UnitExists                                        Unit
+UnitIsDeadOrGhost                                 Unit
+GetComboPoints                                    Target-bound client combo points [4]
+UnitPower                                         Unit (energy and combo points fallback)
+UnitPowerMax                                      Unit (optional, readable maximum energy)
+canaccesstable                                    FrameScript
+canaccessvalue                                    FrameScript
+issecretvalue                                     FrameScript
+
+WIDGET AND FORMATTER METHODS
+SetFont                                           SimpleFontStringAPI [5]
+SetTextColor                                      SimpleFontStringAPI [5]
+SetBackdrop                                       Optional Blizzard BackdropTemplate
+AddLine                                           GameTooltip (optional)
+AddAuraSlot                                       AuraContainer or aura button [3]
+AddBreakpoint                                     NumericRuleFormatterAPI
+ClearAllPoints                                    SimpleScriptRegionResizingAPI
+ClearFocus                                        SimpleEditBoxAPI
+GetText                                           SimpleEditBoxAPI
+SetAutoFocus                                      SimpleEditBoxAPI
+GetParent                                         SimpleRegionAPI
+CreateAnimation                                   SimpleAnimGroupAPI
+CreateAnimationGroup                              SimpleAnimatableObjectAPI
+CreateFontString                                  SimpleFrameAPI
+CreateTexture                                     SimpleFrameAPI
+EnableMouse                                       SimpleScriptRegionAPI
+EnableMouseWheel                                  SimpleScriptRegionAPI (optional)
+GetCenter                                         SimpleScriptRegionAPI
+GetEffectiveScale                                 SimpleFrameAPI, SimpleRegionAPI
+GetFrameLevel                                     SimpleFrameAPI (optional)
+GetHeight                                         SimpleScriptRegionAPI
+GetIcon                                           AuraContainer or aura button [3]
+GetThumbTexture                                   SimpleSliderAPI
+GetWidth                                          SimpleScriptRegionAPI
+Hide                                              SimpleFrameAPI, SimpleScriptRegionAPI
+IsEventRegistered                                 SimpleFrameAPI
+IsForbidden                                       SimpleFrameScriptObjectAPI
+IsPlaying                                         SimpleAnimAPI, SimpleAnimGroupAPI
+IsShown                                           SimpleFrameAPI, SimpleScriptRegionAPI
+IsVisible                                         SimpleFrameAPI, SimpleScriptRegionAPI
+Play                                              SimpleAnimAPI, SimpleAnimGroupAPI
+RegisterEvent                                     SimpleFrameAPI
+RegisterForDrag                                   SimpleFrameAPI
+RegisterUnitEvent                                 SimpleFrameAPI
+SetAllPoints                                      SimpleScriptRegionResizingAPI
+SetAlpha                                          SimpleFrameAPI, SimpleRegionAPI, SimpleFontAPI
+SetApplicationBar                                 AuraContainer or aura button [3]
+SetAuraSlotEnabled                                AuraContainer or aura button [3]
+SetBlendMode                                      SimpleTextureBaseAPI
+SetChecked                                        SimpleCheckboxAPI
+SetClampedToScreen                                SimpleFrameAPI
+SetColorTexture                                   SimpleTextureBaseAPI
+SetDesaturated                                    SimpleTextureBaseAPI
+SetDuration                                       SimpleAnimAPI
+SetDurationBar                                    AuraContainer or aura button [3]
+SetDurationText                                   AuraContainer or aura button [3]
+SetEnabled                                        AuraContainer or aura button [3]
+SetFrameLevel                                     SimpleFrameAPI (optional)
+SetFrameStrata                                    SimpleFrameAPI
+SetHeight                                         SimpleScriptRegionResizingAPI
+SetJustifyH                                       SimpleFontStringAPI, SimpleFontAPI
+SetLooping                                        SimpleAnimGroupAPI
+SetMinMaxValues                                   SimpleStatusBarAPI, SimpleSliderAPI
+SetMovable                                        SimpleFrameAPI
+SetObeyStepOnDrag                                 SimpleSliderAPI
+SetOwner                                          GameTooltip (optional)
+SetOrder                                          SimpleAnimAPI
+SetOrientation                                    SimpleStatusBarAPI, SimpleSliderAPI
+SetPoint                                          SimpleScriptRegionResizingAPI
+SetScale                                          SimpleFrameAPI, SimpleRegionAPI, SimpleAnimScaleAPI
+SetScript                                         SimpleScriptRegionAPI, SimpleAnimAPI, SimpleAnimGroupAPI
+SetShown                                          SimpleFrameAPI, SimpleScriptRegionAPI
+SetSize                                           SimpleScriptRegionResizingAPI
+SetSmoothing                                      SimpleAnimAPI
+SetStatusBarColor                                 SimpleStatusBarAPI
+SetStatusBarTexture                               SimpleStatusBarAPI
+SetTexCoord                                       SimpleTextureBaseAPI
+SetText                                           SimpleFontStringAPI, SimpleButtonAPI
+SetTexture                                        SimpleTextureBaseAPI
+SetThumbTexture                                   SimpleSliderAPI
+SetUnit                                           AuraContainer or aura button [3]
+SetValue                                          SimpleStatusBarAPI, SimpleSliderAPI
+SetValueStep                                      SimpleSliderAPI
+SetVertexColor                                    SimpleRegionAPI
+SetWidth                                          SimpleScriptRegionResizingAPI
+Show                                              SimpleFrameAPI, SimpleScriptRegionAPI
+StartMoving                                       SimpleFrameAPI
+Stop                                              SimpleAnimAPI, SimpleAnimGroupAPI
+StopMovingOrSizing                                SimpleFrameAPI
+UnregisterEvent                                   SimpleFrameAPI
+
+EVENTS (24)
+ACTIONBAR_PAGE_CHANGED                            C_ActionBar
+ACTIONBAR_SLOT_CHANGED                            C_ActionBar
+ADDON_ACTION_BLOCKED                              C_RestrictedActions
+ADDON_ACTION_FORBIDDEN                            C_RestrictedActions
+ADDON_LOADED                                      C_AddOns
+ADDON_RESTRICTION_STATE_CHANGED                   C_RestrictedActions
+PLAYER_ALIVE                                      C_DeathInfo
+PLAYER_DEAD                                       C_DeathInfo
+PLAYER_ENTERING_WORLD                             FrameXML startup events [1]
+PLAYER_LOGIN                                      FrameXML startup events [1]
+PLAYER_REGEN_DISABLED                             Unit
+PLAYER_REGEN_ENABLED                              Unit
+PLAYER_TALENT_UPDATE                              C_SpecializationInfo
+PLAYER_TARGET_CHANGED                             Unit
+COMBO_TARGET_CHANGED                              Target-bound combo event [4]
+PLAYER_UNGHOST                                    C_DeathInfo
+SPELLS_CHANGED                                    C_SpellBook
+SPELL_UPDATE_COOLDOWN                             C_SpellBook
+SPELL_UPDATE_USABLE                               C_SpellBook
+UNIT_AURA                                         C_UnitAuras
+UNIT_MAXPOWER                                     Unit (optional, energy maximum change)
+UNIT_COMBAT                                       Unit
+UNIT_HEALTH                                       Unit
+UNIT_POWER_UPDATE                                 Unit
+UNIT_POWER_FREQUENT                               Optional unit event, validated before registration
+UNIT_SPELLCAST_SUCCEEDED                          Unit
+UPDATE_STEALTH                                    Optional client event (guarded registration)
+UPDATE_BONUS_ACTIONBAR                            C_ActionBar
+
+OTHER RUNTIME DEPENDENCIES
+UIParent, optional Minimap and GameTooltip, SlashCmdList, optional UISpecialFrames, standard GameFont styles,
+NumberFontNormal, UIPanelButtonTemplate, UICheckButtonTemplate,
+CustomAuraContainerTemplate and FifthPointAuraButtonTemplate.
+AuraContainerSortMethod.ExpirationOnly, AuraContainerSortDirection.Reverse,
+Enum.StatusBarTimerDirection.RemainingTime, Enum.NumericRuleFormatRounding.Up,
+Enum.UnitAuraSoundTrigger.Added. Aura setup is guarded per slot.
+
+DISPLAY CHECKS
+Separate addon-owned frames render preview and combo display without casts.
+Canvas and Preview enabled display checked spell rows only; the explicit
+/fifth test all command remains a full-catalog diagnostic.
+Identity and resource files are original RGBA TGA textures.
+The localized glow uses white intensity masks in ADD blend on addon-owned
+textures; its alpha varies while pulsing and fading, with static base geometry.
+Build 71619 returned secret booleans from native frames. The ticker no longer
+queries native aura visibility; it updates only addon-owned light under the
+client-managed aura slot when forbidden state is readable and false.
+Protected action bar status reads also use Core:Read. A regression simulation
+exercises 1100 updates; live client verification remains required.
+No actual client file IDs are used for overlay art; every path is validated.
+The minimap shortcut uses an addon-owned button; movement changes only its own
+anchor. Only unlocked preview regions accept mouse input. No action button is
+mutated.
+Spell cooldown is from C_Spell.GetSpellCooldown, excluding the GCD. Numeric
+time requires readable startTime and duration. Unknown times are not guessed.
+AuraContainer supplies native player aura duration text. Lua fading is only
+used when a readable expirationTime exists. Readable fallback uses the same
+time logic; target debuffs read HARMFUL|PLAYER for the selected target only.
+Premeditation uses an adjustable resource halo, only if learned; pulsing
+violet means readable ready and usable with a valid target, grey otherwise.
+Cooldown remaining is updated from readable expiry, never inferred. The
+pre-combat override shows the resource cluster if usable or credited points are present and CP readable. Actual points
+are read via GetComboPoints(player,target) (UnitPower fallback).
+Color a confirmed gain associated with spellcast success 14183 and a
+readable increase; never make extra points. Clear on spend, target
+change, death or unreadable count. This is bounded event correlation,
+not attribution from protected combat log. Stealth uses guarded
+IsStealthed, UPDATE_STEALTH and UNIT_AURA; when the state API is
+unavailable at setup, a native aura slot is attempted. Restricted data
+can suppress alerts. All graphical spell timer art is removed; native
+text remains managed by AuraContainer.
+The Poised passive is NOT tracked: proc 1328826 only. Venom active is 1310703;
+Boot Knife active is 1329285. All require actual client detection.
+Spell ranks and mechanics references (recheck live):
+https://worldofwarcraft.blizzard.com/en-us/news/24310968
+https://us.forums.blizzard.com/en/wow/t/major-class-final-tuning/2399448
+https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-18-2026
+https://questing.wiki/wow-forever/spells/rogue/
+https://www.wowhead.com/forever/spell=1310703/venom
+https://foreverdb.net/spell/1328826
+https://foreverdb.net/spell/1329285
+
+LIVE CLIENT TEST CHECKLIST
+1. Fully close WoW, back up WTF, replace the addon folder. Reopen.
+   Verify /fifth audit (16001, no relevant API errors) and minimap shortcut.
+2. Open Auras, check previous enable settings, positions and locks.
+   Search by spell name; use Artwork filters, icon and signature buttons.
+   Legacy tint and theme settings are intentionally removed.
+3. Enable selected spells; Canvas mode; drag a glyph, blade pair and combo
+   HUD independently; scroll to resize. Toggle grid/circle/center axes and
+   change spacing, radius and offsets. Verify no position changes until
+   drag or quick placement. Test Grid/Ring/Axis snap, Pair, center and
+   all four Resource HUD placements. Close Canvas, enter combat, and
+   verify guides disappear. Lock; close; /reload; verify persistence.
+4. Trigger Shank, Sprint, Gouge, Blind and Vanish while learned. Enable
+   cooldown with and without Show seconds. Check real countdown, ready
+   brightness/pulse, numeric text only, editable font/size/position, suppressed cooldown glow,
+   no GCD false alerts, and combat-only gating.
+5. Ghostly Strike and Remorseless: trigger proc, verify its isolated
+   signature and optional timer. Select each Ghostly + Garrote/Ambush
+   artwork; confirm the native opener aura appears after Ghostly Strike and
+   hides when consumed or expires, with no duplicate legacy proc cues.
+   Real resource/facing requirements still apply. Check localized glow over bright/busy terrain.
+   Test Slice and Dice active separately.
+   Enable fade and observe last 3 seconds where expiration is readable.
+6. Generate/spend combo points from 0 to 5; verify the five blades and
+   optional full-count pulse. If client restricts points the HUD hides.
+7. Test Premeditation on combo points: violet when usable, grey when not,
+   no edge if not learned or disabled. Cast at 0, 3 and 4 CP, confirm only actual gained points become violet, and consume or change target to clear.
+   Enter/leave stealth and use Vanish, check icon immediately with no combat gate. The fill count must remain accurate.
+   Test Venom, Boot Knife, Death Mark (if talented) with actual buff ID
+   or own current-target debuff. No unsupported or secret data is inferred.
+8. Enter combat during a drag/test: mouse capture/editor closes and live
+   HUD returns. Recheck /fifth audit. Send first Lua error if any.
+
+9. Switch Language to Czech/English in the editor. Verify all seven tabs,
+   Canvas, spell search, previews, tooltips and saved language after /reload.
+   Spell names and slash commands remain English; check Czech font glyphs
+   and label readability in the actual game client.
+
+
+0.11.0 OPTIONAL COOLDOWN MANAGER / PROFILE REVIEW
+CDM prefers the initialized provider owned by CooldownViewerSettings, not
+the similarly named standalone global mixin. Read its clean display cache
+(IsDirty and GetDisplayData, orderedCooldownIDs, cooldownInfoByID). If the
+cache is unbuilt or dirty, read the loaded current active layout with
+AccessOnly, and combine public cooldown data with actual saved category
+overrides and order in an addon-owned snapshot. Default layout is used only
+when the loaded manager confirms no custom layout is active. Honor hidden
+defaults, restrictions and spec changes. Never invoke Blizzard's rebuild or
+layout writers; no reparenting of Blizzard/EllesmereUI frames or private
+cooldown values. If the source is unavailable, no imported icon suppresses
+manual cues.
+Only matching compact readiness indicators can be replaced; signatures
+and native proc/buff auras stay independent. The row contains addon-owned
+frames. Native cooldown widgets accept client duration objects; protected
+or otherwise unreadable values are passed only if the widget accepts them,
+otherwise omit the timer. No false exact waste detection or inferred
+cooldowns. The following optional APIs are guarded (Forever branch):
+[6] https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettingsDataProvider.lua
+[7] https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameAPICooldownDocumentation.lua
+[8] https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua
+[9] https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleEditBoxAPIDocumentation.lua
+[10] https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_APIDocumentationGenerated/LuaDurationObjectAPIDocumentation.lua
+[11] https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_APIDocumentationGenerated/SecretPredicateAPI.lua
+C_Spell.GetSpellInfo                       Spell API [8], optional icon lookup
+C_Spell.GetSpellTexture                    Spell API [8], optional native icon
+C_Spell.GetSpellCharges                    Spell API [8], optional charge lookup
+C_Spell.GetSpellCooldownDuration            Spell API [8], ignoreGCD native duration object
+C_Spell.GetSpellChargeDuration              Spell API [8], optional native charge time
+C_Secrets.ShouldSpellAuraBeSecret           Optional aura secrecy predicate, conservative fallback
+C_Secrets.ShouldAurasBeSecret               Optional global aura restriction predicate
+C_UnitAuras.GetPlayerAuraBySpellID            Guarded actual player buff lookup
+C_UnitAuras.GetAuraDuration                 Optional native linked duration
+CooldownViewerDataProvider                  Read-only client cache [6]
+IsDirty                                     Read-only cache guard [6]
+GetDisplayData                              Read-only cache getter [6]
+CooldownViewerSettings                      Initialized provider/manager owner (settings source)
+GetDataProvider                             Read-only getter from Blizzard settings
+GetLayoutManager                            Read-only loaded layout getter
+IsLoaded                                    Read-only manager readiness
+IsLayoutUpdateQueued                        Read-only spec transition guard
+GetActiveLayout                             AccessOnly mode, never AllowCreate
+GetActiveLayoutID                           Read-only active layout identity
+CooldownManagerLayout_GetClassAndSpecTag     Read-only active layout tag
+CooldownManagerLayout_GetOrderedCooldownIDs  Read-only saved cooldown order
+CooldownManagerLayout_GetCooldownInfo        Read-only with allowCreate=false
+CooldownViewerUtil.GetCurrentClassAndSpecTag Read current class/spec tag
+C_CooldownViewer.GetCooldownViewerCategorySet Public native category IDs, including unlearned for order reconciliation
+C_CooldownViewer.GetCooldownViewerCooldownInfo Public native cooldown metadata
+FlagsUtil.IsSet                             Read documented HideByDefault bit
+[C1] https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.lua
+[C2] https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettingsLayoutManager.lua
+[C3] https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_APIDocumentationGenerated/CooldownViewerDocumentation.lua
+GetRemainingDuration                        LuaDurationObject API [10], readable only
+IsZero                                      LuaDurationObject API [10], guarded
+SetCooldownFromDurationObject                Owned cooldown widget [7]
+SetCooldown                                 Owned cooldown widget [7]
+SetDrawSwipe                                Owned cooldown widget [7]
+SetDrawEdge                                 Owned cooldown widget [7]
+SetDrawBling                                Owned cooldown widget [7]
+SetHideCountdownNumbers                      Owned cooldown widget [7]
+GetCountdownFontString                      Owned cooldown widget [7]
+Clear                                      Owned cooldown widget [7]
+COOLDOWN_VIEWER_DATA_LOADED                  Optional registered CDM event
+COOLDOWN_VIEWER_TABLE_HOTFIXED                Optional registered CDM event
+COOLDOWN_VIEWER_SPELL_OVERRIDE_UPDATED        Optional registered CDM event
+SPELL_UPDATE_CHARGES                        Optional spell-charge event
+SetMaxLetters                               Owned profile text field [9]
+SetFocus                                    Owned profile text field [9]
+HighlightText                               Owned profile text field [9]
+
+10. Select Orb / Shank Blade / Diamond from Resource HUD. Check all four
+    orientations, full/empty/premed state, pulse, timer preview and reload.
+11. In Blizzard CDM select two learned cooldowns. In /fifth cdm switch
+    Manual -> CDM -> Hybrid, try Ready/cooldown and Tracked Buffs; reorder
+    in Blizzard out of combat and ensure the row follows. Verify native
+    time or safe omission for secret/unknown values. If provider is absent
+    enable Blizzard CDM in its own UI, open settings and refresh. Compare
+    with spell buttons during BG/raid; no false ready/duplicate manual cue.
+    Check drag, lock, position, layout, preview and combat transitions.
+12. In Profiles export, validate, and import code with and without layout.
+    Verify a malformed code is rejected; apply a starter PvP/PvE preset
+    only intentionally. Existing Energy and custom placement remain.
+
+Energy Halo (optional, independent 2D resource overlay)
+-------------------------------------------------------
+Reads UnitPower/UnitPowerMax with secret-safe checks. For public finite
+energy, the displayed fill uses the exact public fraction; for restricted
+data UnitPowerPercent evaluates native C_CurveUtil curves and their outputs
+pass directly to Texture:SetAlpha. Native SetFormattedText displays the
+optional numeric energy when allowed. Invalid or unavailable data hides the
+Halo. Combat events and optionally a positive readable IsStealthed result
+gate live visibility. All layout and drag operations use ordinary addon-owned
+UIParent frames as in Combo.lua. Four styles and three thicknesses use a
+compact track/full image and 32 disjoint alpha-driven gold slices per design,
+shared by both renderer paths. No forbidden parent changes, world anchor,
+guesswork or CVar changes.
+
+Poison Reminder (optional, independent weapon-coating display)
+------------------------------------------------------------
+C_Item.GetItemInfoInstant                          ItemDocumentation: equipped weapon class/equip location; read-only
+C_Item.GetWeaponEnchantInfo                       ItemDocumentation: Enum.WeaponSlot and ItemEnchantType; read-only, guard secret/unreadable records
+GetInventoryItemID                                Inventory: player equipped slot only; guard unavailable result
+UnitLevel                                         Unit: player level; guard unavailable result
+PLAYER_EQUIPMENT_CHANGED                          Weapon reminder refresh, no secure actions
+PLAYER_LEVEL_UP                                   Weapon reminder level eligibility refresh
+UNIT_INVENTORY_CHANGED                            Player inventory only; refresh coating
+WEAPON_ENCHANT_CHANGED                            Native weapon coating refresh; optional event, bounded polling fallback
+WEAPON_SLOT_CHANGED                               Native weapon slot refresh; optional event, bounded polling fallback
+
+Client source: Forever Blizzard FrameXML BuffFrame.lua and Item API
+GetWeaponEnchantInfo(slot) records; individual enchant IDs from Forever
+1.60.1.71619 game spell/enchant data (see Poison.lua). Only readable
+known poison IDs count as applied; known stones/oils are not poisons;
+unknown active or inaccessible coating records suppress uncertain warnings.
+The addon reads equipment and current coatings only; it never uses items.
+
+13. /fifth halo: enable, sample 0/25/65/100, select thickness, unlock,
+    position/resize independently, lock, stop preview; verify real charge
+    in combat, hidden after combat and optional Stealth. Test actual max
+    energy above 100 and check disabled Halo restores legacy setting.
+14. /fifth poison: enable, optional labels/pulse, preview and drag. Verify
+    both hands without poisons, applying only main hand or off hand, both
+    coated, expiry, weapon swaps, empty off-hand, an applied sharpening
+    stone, and entering/exiting combat. No warning at levels below 20;
+    early poison skill learning is not inferred from bag stock.
+15. Test both simultaneously and export/import layouts; inspect /fifth audit
+    for errors; restricted power uses native curves if supported, otherwise hides Halo without stopping independent reminder.
+    Confirm actual native records and positions in live 71619.
+GetFont                                           FontInstance: save original face, size and flags for addon-owned Czech text only
+CreateFont                                        Font: addon-namespaced private Czech button font copies only
+CopyFontObject                                    Font: copy existing template styling without altering original object
+GetNormalFontObject                               Button: read original template font object
+GetHighlightFontObject                            Button: read original template font object
+GetDisabledFontObject                             Button: read original template font object
+SetNormalFontObject                               Button: switch only FifthPoint-owned button
+SetHighlightFontObject                            Button: switch only FifthPoint-owned button
+SetDisabledFontObject                             Button: switch only FifthPoint-owned button
+GetFontString                                     Button: optional own fallback text region
+
+UnitPowerPercent    Unit: read player energy as native normalized percentage or curve output; never inspect a secret result
+C_CurveUtil.CreateCurve    CurveUtil: native linear opacity curves for the Halo
+AddPoint    LuaCurveObject: public input/output control points for native evaluation
+SetFormattedText    FontString: native display of restricted numeric energy, guarded with pcall
+
+GetStringWidth                                    FontString: visible own text glyph-run metric; no shared UI mutations
+
+0.13.0: Rotation uses existing safe spell, unit power, cooldown and aura reads
+plus optional C_Spell.IsSpellInRange. Display-only, no action calls. Combo/poison
+check stock panel visibility without changing panel state. Boot Knife colors
+only readable, observed CP gains tied to the real cast/buff. Verify in-game
+spell availability, aura layout and proc attribution with current Forever build.
+
+0.13.1: live Rotation differentiates confirmed ready, confirmed unavailable,
+and restricted/unreadable states. Manual order is validated and normalized;
+no secret state is decoded or inferred from UI geometry. Dimmed configured
+priorities are conditional only. Status and audit identify the current mode.
+
+1.0.0: experimental Rotation HUD removed. Legacy profile groups are parsed
+and ignored; no rotation logic remains. All custom media and resource
+textures updated, preserving display-only semantics. English/Czech/German
+settings and font fallback verified in simulation. Check live German UI,
+painted proc auras, colored CP and 4 Halo designs on the actual client.

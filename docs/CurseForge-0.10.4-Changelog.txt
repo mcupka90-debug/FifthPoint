@@ -1,0 +1,7 @@
+Fifth Point 0.10.4 Beta
+- Canvas grid, adjustable circular guide and center axes.
+- Configurable snap to grid, ring or center axes.
+- Quick alignment for selected unlocked auras and Resource HUD, with
+  mirrored signature-pair placement.
+- Independent saved guide settings; never visible during live combat.
+- WoW Forever 1.60.1 (Interface 16001); previous settings preserved.

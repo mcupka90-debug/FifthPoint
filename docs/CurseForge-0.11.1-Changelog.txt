@@ -1,0 +1,6 @@
+Fifth Point 0.11.1 Beta (test build)
+
+- Optional independent Energy Halo screen-space resource arc: combat-only by default, optional Stealth, adjustable position, width/height/thickness and number. Original resource display remains.
+- Optional single Venom Drop reminder for missing weapon poison, hand labels and gentle pulse. Hides when all monitored weapons are coated. Display only.
+- EN/CZ controls, existing profile settings preserved.
+- Live Forever 1.60.1 / 16001 test required. Not yet submitted to CurseForge.
